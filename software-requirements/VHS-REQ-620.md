@@ -148,3 +148,7 @@ confirmed active Docker daemon container mode ([[VHS-REQ-650]]).
   toasts that nag the user about the divergence. Keep auto-detection
   re-runs gated by the existing focus-event throttle — config-change
   refreshes must always re-render from the cached detection.
+
+## TestID
+
+[[TEST-620]]

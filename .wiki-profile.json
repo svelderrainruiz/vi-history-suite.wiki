@@ -14,7 +14,17 @@
         "Agent Work Scope",
         "Implementation References",
         "Verification References",
-        "Change Guidance"
+        "Change Guidance",
+        "TestID"
+      ]
+    },
+    {
+      "scope": "test",
+      "directory": "tests",
+      "idPrefix": "TEST",
+      "sections": [
+        "Stimulus",
+        "Required observation"
       ]
     }
   ]

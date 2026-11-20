@@ -52,3 +52,7 @@ output behavior through stable fakes.
 - Keep this requirement focused on reusable test architecture. Do not change
   extension command exposure, runtime selection behavior, persisted data
   formats, package version, or Marketplace release flow under this requirement.
+
+## TestID
+
+[[TEST-614]]

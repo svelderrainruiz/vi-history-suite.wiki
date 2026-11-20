@@ -67,3 +67,7 @@ the Command Palette, or the raw setting.
 - Keep the container image selection co-located with the docker provider choice
   and discovery best-effort and bounded; never let an unavailable discovery or a
   cancelled selection throw out of the panel or clobber the persisted selection.
+
+## TestID
+
+

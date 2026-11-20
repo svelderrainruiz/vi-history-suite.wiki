@@ -74,3 +74,7 @@ single-file HTML ([[VHS-REQ-640]]) and is not configurable.
   CreateComparisonReport operation help; do not expose flags the CLI operation
   does not honor. Do not reintroduce a report-format setting or a multi-file
   report type for newly generated reports ([[VHS-REQ-640]]).
+
+## TestID
+
+[[TEST-620]]

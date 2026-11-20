@@ -81,3 +81,7 @@ increment.
   fallback so an unreachable or older daemon never blocks acquisition. Keep the
   percentage monotonic and clamped, and keep the parser/aggregator pure so the
   daemon-socket surface stays the only impure boundary.
+
+## TestID
+
+

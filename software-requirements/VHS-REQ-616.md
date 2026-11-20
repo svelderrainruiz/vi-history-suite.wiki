@@ -67,3 +67,7 @@ manual command.
 - Keep detection filesystem-only at activation time; richer registry,
   daemon-reachability, or process probes belong to
   `comparisonRuntimeLocator` and `vihs --validate`.
+
+## TestID
+
+[[TEST-616]]

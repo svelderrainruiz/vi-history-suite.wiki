@@ -51,3 +51,7 @@ governed and default-disabled, tracked separately under its own requirement.
 
 - Keep read surfaces read-only and fail-closed-on-auth; introduce acting
   surfaces only under [[VHS-REQ-696]] and never enable them by default.
+
+## TestID
+
+

@@ -69,3 +69,7 @@ commit body that is otherwise unrecoverable from the rendered binary VI diff.
 - Reuse the commit-body escaping, line-break preservation, and empty-body
   fallback pattern established for the history panel ([[VHS-REQ-639]]); do not
   introduce new Git reads or alter comparison runtime behavior.
+
+## TestID
+
+

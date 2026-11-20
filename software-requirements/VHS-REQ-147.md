@@ -47,3 +47,7 @@ left/right input paths before launching comparison tooling.
   and enumerating the actual removed/retained artifacts — so the legacy
   retained-tree prune is skipped for that path (the staged pair is no longer
   kept as retained evidence; the retained report and metadata are).
+
+## TestID
+
+[[TEST-147]]

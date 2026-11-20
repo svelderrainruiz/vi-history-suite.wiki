@@ -87,3 +87,7 @@ constructed once at activation.
   cache-only display or a materialized revision) and the scan provider and
   store constructed once and injected, so the coverage-excluded entrypoint holds
   no scan logic and the pure trigger and mapper stay fully unit-tested.
+
+## TestID
+
+

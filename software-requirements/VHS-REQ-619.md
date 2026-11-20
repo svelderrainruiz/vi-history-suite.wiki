@@ -76,3 +76,7 @@ prerequisite is missing.
   re-probe inside the `labviewViHistory.open` hot path. Richer health
   checks (worktree state, repo bounds) belong to the existing Git CLI
   wrappers under `src/git/`.
+
+## TestID
+
+

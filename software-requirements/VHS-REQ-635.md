@@ -67,3 +67,7 @@ ineligibility message.
 - Prefer selected-file Git and signature checks over background repository
   inventory. If future features need repository-wide inventory, keep them
   optional and outside the blocking open-history path.
+
+## TestID
+
+[[TEST-635]]

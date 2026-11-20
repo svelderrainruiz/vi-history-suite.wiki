@@ -54,3 +54,7 @@ for each retained revision in place of the adjacent-pair chronology column.
 
 - Keep panel content factual; render Git commit text without inferred
   summaries.
+
+## TestID
+
+[[TEST-639]]

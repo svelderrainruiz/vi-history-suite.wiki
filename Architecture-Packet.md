@@ -103,7 +103,7 @@ interacts with:
 ## Retained Decision Rationale
 
 The retained architecture decisions are recorded as Architecture Decision
-Records under [[ADR-Index]], indexed in
+Records under docs/architecture/adr/ ([[ADR-Index]]), indexed in
 the ADR index ([[ADR-Index]]). The index and each ADR's required
 structure are gated by `npm run adr:check` (also run on pre-push), which
 additionally enforces that every Active software requirement (SRS) is linked

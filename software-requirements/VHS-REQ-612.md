@@ -66,3 +66,7 @@ so users do not need to rerun the prepare command after install or upgrade.
   auto-materialization, and launcher self-healing; do not change runtime
   selection semantics here. Selection seed-or-repair and missing-runtime UX
   are owned by [[VHS-REQ-616]] and [[VHS-REQ-617]] respectively.
+
+## TestID
+
+[[TEST-612]]

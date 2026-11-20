@@ -84,3 +84,7 @@ for the not-installed case.
   Detection of the Docker facts stays in the locator ([[VHS-REQ-155]]) and the
   install URL stays single-sourced in `runtimeAvailabilityNotice.ts`; this
   requirement owns only the suppression gate, toast copy, and install action.
+
+## TestID
+
+

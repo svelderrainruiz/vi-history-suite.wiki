@@ -74,3 +74,7 @@ of the preview-cache fabric and never launches LabVIEW or mutates the cache.
   inputs (workspace, manifest, cache directory). Detecting per-VI content drift
   against the current bytes (beyond manifest-key presence) belongs to the
   portable-bundle verification ([[VHS-REQ-672]]), not this coverage model.
+
+## TestID
+
+

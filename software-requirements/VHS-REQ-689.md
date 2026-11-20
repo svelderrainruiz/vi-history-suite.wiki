@@ -53,3 +53,7 @@ the transport wiring around the covered protocol core is itself verifiable.
   preserve newline framing, blank-line skipping, the end-of-stream flush, and
   the JSON-RPC parse-error fail-safe, and keep protocol logic in the covered
   `handleViSemanticMcpMessage` dispatcher.
+
+## TestID
+
+

@@ -63,3 +63,7 @@ output tree and runs through its own runner rather than the unit test gate.
 - Keep the payload-staging functions pure so they stay unit-verifiable, and
   never seed synthetic stub VIs into the workspace fixture — the extension-host
   suite must run against real repository VIs to prove the shipped path.
+
+## TestID
+
+

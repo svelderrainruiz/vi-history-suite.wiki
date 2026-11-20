@@ -73,3 +73,7 @@ runs only on the gate's block branch on Windows.
   detection stays filesystem-only ([[VHS-REQ-616]]); only the gate's block branch
   consults the registry, and only on Windows. The synchronous gate decision
   helper stays pure so its existing tests and contract are preserved.
+
+## TestID
+
+

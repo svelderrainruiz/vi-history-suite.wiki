@@ -84,3 +84,7 @@ feature is discoverable before one is run.
   await a LabVIEW comparison from a hover. Keep the narrative text the single
   `renderViSemanticNarrative` output shared with the MCP tools and PR/CI
   comment surfaces rather than introducing a second narrative dialect.
+
+## TestID
+
+

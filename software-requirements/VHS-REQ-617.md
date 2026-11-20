@@ -81,3 +81,7 @@ repeated detection costs.
 
 - Keep first-run gating, throttling, and copy in this requirement; runtime
   detection itself stays under [[VHS-REQ-616]].
+
+## TestID
+
+[[TEST-617]]

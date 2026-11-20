@@ -82,3 +82,7 @@ missed the shared LabVIEW CLI launcher.
   documented-candidate contract holds. Activation detection stays
   filesystem-only; registry-resolved and custom-path installs (the
   locator-only superset) are out of scope for this parity requirement.
+
+## TestID
+
+
