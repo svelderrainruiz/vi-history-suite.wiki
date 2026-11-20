@@ -108,6 +108,17 @@ before work is treated as complete.
 - `tests/unit/customizationGovernanceAuditScript.test.ts`
 - `manual:definition-of-done-release-readiness-review`
 
+## Evidence Files
+
+- `tests/unit/definitionOfDoneGate.test.ts`
+- `tests/unit/closeoutEvidenceScript.test.ts`
+- `tests/unit/assuranceStateScript.test.ts`
+- `tests/unit/multiStandardsAuditScript.test.ts`
+- `tests/unit/marketplaceReleaseWorkflow.test.ts`
+- `tests/unit/releaseReadinessScript.test.ts`
+- `tests/unit/traceabilityAuditScript.test.ts`
+- `tests/unit/customizationGovernanceAuditScript.test.ts`
+
 ## Change Guidance
 
 - Keep this requirement as the operating contract for Done and keep hosted

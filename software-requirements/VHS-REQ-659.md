@@ -103,6 +103,18 @@ The full text is in [[VHS-REQ-659-Acceptance-Criteria]]: this page would exceed 
 - `tests/unit/revisionViTree.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/viPreviewEditor.test.ts`
+- `tests/unit/viPreviewCache.test.ts`
+- `tests/unit/viPreviewRuntimeAdapter.test.ts`
+- `tests/unit/viPreviewWebview.test.ts`
+- `tests/unit/viPreviewRenderSource.test.ts`
+- `tests/unit/viPreviewFramesViewer.test.ts`
+- `tests/unit/viPreviewSessionManager.test.ts`
+- `tests/unit/viPreviewSessionRuntime.test.ts`
+- 12 further cited test file(s) are omitted by the page-margin cap, see docs/testing/wiki-stub-reasons.json.
+
 ## Change Guidance
 
 - The renderer is NI's `PrintToSingleFileHtml` operation (from
@@ -125,4 +137,4 @@ The full text is in [[VHS-REQ-659-Acceptance-Criteria]]: this page would exceed 
 
 ## TestID
 
-
+[[TEST-659]]

@@ -38,10 +38,15 @@ bytes 8 through 11 and accepting the `LVIN` or `LVCC` signatures.
 - `tests/unit/viMagic.test.ts`
 - `tests/unit/viMagicWrapper.test.ts`
 
+## Evidence Files
+
+- `tests/unit/viMagic.test.ts`
+- `tests/unit/viMagicWrapper.test.ts`
+
 ## Change Guidance
 
 - Do not replace content detection with extension-only detection.
 
 ## TestID
 
-
+[[TEST-001]]

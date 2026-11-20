@@ -70,6 +70,11 @@ reusable-workflow delegation pattern ([[VHS-REQ-661]]) with a trusted-ref guard.
 - `tests/unit/viPreviewWorkspaceScan.test.ts`
 - `tests/unit/viPreviewCacheWarmerCli.test.ts`
 
+## Evidence Files
+
+- `tests/unit/previewCacheFleetWorkflow.test.ts`
+- `tests/unit/viPreviewWorkspaceScan.test.ts`
+
 ## Change Guidance
 
 - Keep the fleet a thin composition of the existing worker/bundle/exchange
@@ -79,4 +84,4 @@ reusable-workflow delegation pattern ([[VHS-REQ-661]]) with a trusted-ref guard.
 
 ## TestID
 
-
+[[TEST-674]]

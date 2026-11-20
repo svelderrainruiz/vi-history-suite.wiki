@@ -86,6 +86,11 @@ out-of-scope for this harness.
 - `tests/unit/windowsRuntimeMatrixWorkflow.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/runWindowsRuntimeMatrixScript.test.ts`
+- `tests/unit/windowsRuntimeMatrixWorkflow.test.ts`
+
 ## Change Guidance
 
 - Keep the assertion key on `runtimeBlockedReason` string equality

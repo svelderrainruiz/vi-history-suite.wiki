@@ -141,6 +141,18 @@ confirmed active Docker daemon container mode ([[VHS-REQ-650]]).
 - `tests/unit/runtimeCommands.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/runtimeAvailabilityNotice.test.ts`
+- `tests/unit/runtimeAvailabilityWatcher.test.ts`
+- `tests/unit/runtimeReportPanel.test.ts`
+- `tests/unit/openRuntimeReportPanelCommand.test.ts`
+- `tests/unit/comparisonReportAction.test.ts`
+- `tests/unit/dockerDaemonPlatform.test.ts`
+- `tests/unit/containerImageCatalog.test.ts`
+- `tests/unit/pickRuntimeProviderCommand.test.ts`
+- `tests/unit/runtimeCommands.test.ts`
+
 ## Change Guidance
 
 - Treat the persisted selection as the authoritative source of truth

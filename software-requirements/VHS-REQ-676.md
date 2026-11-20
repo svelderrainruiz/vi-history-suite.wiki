@@ -70,6 +70,12 @@ specific dev-tools version without a Marketplace republish ([[VHS-REQ-677]]).
 - `tests/unit/buildDevToolsReleaseScript.test.ts`
 - `tests/unit/devToolsReleaseWorkflow.test.ts`
 
+## Evidence Files
+
+- `tests/unit/semver.test.ts`
+- `tests/unit/buildDevToolsReleaseScript.test.ts`
+- `tests/unit/devToolsReleaseWorkflow.test.ts`
+
 ## Change Guidance
 
 - Keep the version an independent SemVer 2.0 line; extend the provenance packet
@@ -79,4 +85,4 @@ specific dev-tools version without a Marketplace republish ([[VHS-REQ-677]]).
 
 ## TestID
 
-
+[[TEST-676]]

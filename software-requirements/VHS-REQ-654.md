@@ -75,6 +75,11 @@ increment.
 - `tests/unit/requirementsDocs.test.ts`
 - `manual:windows-container-image-cold-pull-progress`
 
+## Evidence Files
+
+- `tests/unit/dockerImagePullProgress.test.ts`
+- `tests/unit/comparisonRuntimeLocator.test.ts`
+
 ## Change Guidance
 
 - Keep the Engine API call read-only, anonymous, and bounded, and keep the CLI
@@ -84,4 +89,4 @@ increment.
 
 ## TestID
 
-
+[[TEST-654]]

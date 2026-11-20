@@ -67,6 +67,12 @@ republish.
 - `tests/unit/packageManifest.test.ts`
 - `tests/unit/viSemanticMcpServerProvider.test.ts`
 
+## Evidence Files
+
+- `tests/unit/devToolsInstaller.test.ts`
+- `tests/unit/devToolsRuntime.test.ts`
+- `tests/unit/viSemanticMcpServerProvider.test.ts`
+
 ## Change Guidance
 
 - Preserve the fail-closed, official-source-only, trust-gated posture. Reuse the
@@ -76,4 +82,4 @@ republish.
 
 ## TestID
 
-
+[[TEST-679]]

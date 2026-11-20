@@ -62,6 +62,12 @@ manual command.
 - `tests/unit/extensionActivationLazySideEffects.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/runtimeAutoDetect.test.ts`
+- `tests/unit/runtimeSettingsSeed.test.ts`
+- `tests/unit/extensionActivationLazySideEffects.test.ts`
+
 ## Change Guidance
 
 - Keep detection filesystem-only at activation time; richer registry,

@@ -61,6 +61,10 @@ real-world testing through the same single manual, gated release lever.
 - `tests/unit/marketplaceReleaseWorkflow.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/marketplaceReleaseWorkflow.test.ts`
+
 ## Change Guidance
 
 - Keep the channel derived from version parity as the source of truth and the
@@ -70,4 +74,4 @@ real-world testing through the same single manual, gated release lever.
 
 ## TestID
 
-
+[[TEST-678]]

@@ -68,6 +68,11 @@ Compare.
 - `tests/unit/runtimeAvailabilityNotice.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/extensionActivationLazySideEffects.test.ts`
+- `tests/unit/runtimeAvailabilityNotice.test.ts`
+
 ## Change Guidance
 
 - Keep the gate keyed on the LabVIEW CLI prerequisite and the cached
@@ -81,4 +86,4 @@ Compare.
 
 ## TestID
 
-
+[[TEST-627]]

@@ -46,6 +46,10 @@ evaluation as the primary human-friendly local test path.
 - `tests/unit/publicDocSourceLinks.test.ts`
 - `manual:devcontainer-extension-host`
 
+## Evidence Files
+
+- `tests/unit/publicDevcontainerSurface.test.ts`
+
 ## Change Guidance
 
 - Keep the devcontainer path focused on source evaluation, not release
@@ -53,4 +57,4 @@ evaluation as the primary human-friendly local test path.
 
 ## TestID
 
-
+[[TEST-596]]

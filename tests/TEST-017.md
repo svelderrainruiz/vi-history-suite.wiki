@@ -2,7 +2,7 @@
 
 ## Stimulus
 
-Member commit: vi-history-suite `645ae2add8ff8495ab9852cbc8a59917b87c2e8d`. Run these steps in a clean checkout of it, on linux-x64:
+Member commit: vi-history-suite `d7e47032eed0c258c78347e67d7fbe578beadf81`. Run these steps in a clean checkout of it, on linux-x64:
 
 1. `npm ci`
 2. `npx vitest run tests/unit/viHistoryModel.test.ts tests/unit/historyPanelRendering.test.ts tests/unit/runtimeReportPanel.test.ts`
@@ -76,5 +76,3 @@ Each test case below passes at the member commit. Linked requirements, not verif
 - `tests/unit/runtimeReportPanel.test.ts` › renderRuntimeReportPanelHtml (VHS-REQ-620 / VHS-REQ-645) › surfaces a no-detection banner when detection has not completed (VHS-REQ-620.5)
 - `tests/unit/runtimeReportPanel.test.ts` › renderRuntimeReportPanelHtml advanced runtime section (VHS-REQ-620.8) › renders the CLI connect-timeout number input with the current value and bounds
 - `tests/unit/runtimeReportPanel.test.ts` › renderRuntimeReportPanelHtml advanced runtime section (VHS-REQ-620.8) › reflects the current persisted timeout value in the input
-
-Not verified here: `tests/integration/suite/extensionHost.test.ts`: it needs a VS Code extension host, which the evidence does not run.

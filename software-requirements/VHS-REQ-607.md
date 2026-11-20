@@ -49,6 +49,10 @@ setup failures.
 
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- None: reason code generic-evidence-only, see docs/testing/wiki-stub-reasons.json.
+
 ## Change Guidance
 
 - Keep field intake narrowly focused on routing evidence; do not add release
@@ -56,4 +60,4 @@ setup failures.
 
 ## TestID
 
-
+[[TEST-607]]

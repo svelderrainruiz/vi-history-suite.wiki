@@ -60,6 +60,11 @@ false positives.
 - `tests/unit/checkEnvSyncScript.test.ts`
 - `tests/unit/installGitHooksScript.test.ts`
 
+## Evidence Files
+
+- `tests/unit/checkEnvSyncScript.test.ts`
+- `tests/unit/installGitHooksScript.test.ts`
+
 ## Change Guidance
 
 - Keep the hard-stale set minimal (toolchain-breaking only); add new advisory
@@ -69,4 +74,4 @@ false positives.
 
 ## TestID
 
-
+[[TEST-697]]

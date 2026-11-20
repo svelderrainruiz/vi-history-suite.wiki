@@ -39,10 +39,14 @@ The primary command shall remain registered as
 - `tests/unit/extensionActivationLazySideEffects.test.ts`
 - `tests/integration/suite/extensionHost.test.ts`
 
+## Evidence Files
+
+- `tests/unit/extensionActivationLazySideEffects.test.ts`
+
 ## Change Guidance
 
 - Treat command IDs as public extension API.
 
 ## TestID
 
-
+[[TEST-082]]

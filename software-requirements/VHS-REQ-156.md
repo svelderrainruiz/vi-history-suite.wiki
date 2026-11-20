@@ -126,6 +126,11 @@ an actionable failure reason instead of an unbounded stall.
 - `tests/unit/comparisonReportExecutionPlan.test.ts`
 - `tests/unit/comparisonReportRuntimeExecution.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonReportExecutionPlan.test.ts`
+- `tests/unit/comparisonReportRuntimeExecution.test.ts`
+
 ## Change Guidance
 
 - Keep the headless decision inside the plan so runtime evidence reflects
@@ -142,4 +147,4 @@ an actionable failure reason instead of an unbounded stall.
 
 ## TestID
 
-[[TEST-623]]
+[[TEST-623]], [[TEST-156]]

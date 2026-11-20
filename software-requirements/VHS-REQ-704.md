@@ -52,6 +52,10 @@ a safe no-op without it; the workflow executes no pull-request code even under
 - `tests/unit/addToProjectWorkflow.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/addToProjectWorkflow.test.ts`
+
 ## Change Guidance
 
 - Project #4 (`vihs`) is authoritative; do not point this at the duplicate
@@ -60,4 +64,4 @@ a safe no-op without it; the workflow executes no pull-request code even under
 
 ## TestID
 
-
+[[TEST-704]]

@@ -2,10 +2,10 @@
 
 ## Stimulus
 
-Member commit: vi-history-suite `645ae2add8ff8495ab9852cbc8a59917b87c2e8d`. Run these steps in a clean checkout of it, on linux-x64:
+Member commit: vi-history-suite `d7e47032eed0c258c78347e67d7fbe578beadf81`. Run these steps in a clean checkout of it, on linux-x64:
 
 1. `npm ci`
-2. `npx vitest run tests/unit/definitionOfDoneGate.test.ts tests/unit/closeoutEvidenceScript.test.ts tests/unit/assuranceStateScript.test.ts tests/unit/multiStandardsAuditScript.test.ts tests/unit/marketplaceReleaseWorkflow.test.ts tests/unit/releaseReadinessScript.test.ts tests/unit/requirementsDocs.test.ts tests/unit/traceabilityAuditScript.test.ts tests/unit/customizationGovernanceAuditScript.test.ts`
+2. `npx vitest run tests/unit/definitionOfDoneGate.test.ts tests/unit/closeoutEvidenceScript.test.ts tests/unit/assuranceStateScript.test.ts tests/unit/multiStandardsAuditScript.test.ts tests/unit/marketplaceReleaseWorkflow.test.ts tests/unit/releaseReadinessScript.test.ts tests/unit/traceabilityAuditScript.test.ts tests/unit/customizationGovernanceAuditScript.test.ts`
 
 ## Required observation
 
@@ -44,7 +44,6 @@ Each test case below passes at the member commit. Linked requirements, not verif
 - `tests/unit/marketplaceReleaseWorkflow.test.ts` › Marketplace release workflow › passes --pre-release only on the pre-release channel (VHS-REQ-678.2)
 - `tests/unit/marketplaceReleaseWorkflow.test.ts` › Marketplace release workflow › keeps every VHS-REQ-609/670 release guard applying to both channels with no auto trigger (VHS-REQ-678.4)
 - `tests/unit/releaseReadinessScript.test.ts`
-- `tests/unit/requirementsDocs.test.ts`
 - `tests/unit/traceabilityAuditScript.test.ts` › traceability audit script › exports valid classification constants (VHS-REQ-601.19)
 - `tests/unit/traceabilityAuditScript.test.ts` › traceability audit script › defines implementation and test glob patterns
 - `tests/unit/traceabilityAuditScript.test.ts` › traceability audit script › parses CSV with quoted fields and semicolons

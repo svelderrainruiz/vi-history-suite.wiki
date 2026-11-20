@@ -56,6 +56,11 @@ selectable offline without needless re-pulls.
 - `tests/unit/pickContainerImageVersionCommand.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/containerImageCatalog.test.ts`
+- `tests/unit/pickContainerImageVersionCommand.test.ts`
+
 ## Change Guidance
 
 - Treat the local list as authoritative for the offline/already-pulled case;
@@ -63,4 +68,4 @@ selectable offline without needless re-pulls.
 
 ## TestID
 
-
+[[TEST-648]]

@@ -60,6 +60,11 @@ so users do not need to rerun the prepare command after install or upgrade.
 - `tests/integration/suite/extensionHost.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/localRuntimeSettingsCli.test.ts`
+- `tests/unit/extensionActivationLazySideEffects.test.ts`
+
 ## Change Guidance
 
 - Keep this requirement focused on installed CLI preparation, activation

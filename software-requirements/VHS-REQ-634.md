@@ -66,6 +66,12 @@ runs only on the gate's block branch on Windows.
 - `tests/unit/runtimeAvailabilityNotice.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonRuntimeLocator.test.ts`
+- `tests/unit/extensionActivationLazySideEffects.test.ts`
+- `tests/unit/runtimeAvailabilityNotice.test.ts`
+
 ## Change Guidance
 
 - Keep the probe bounded and fail-open-safe: it must never throw out of the
@@ -76,4 +82,4 @@ runs only on the gate's block branch on Windows.
 
 ## TestID
 
-
+[[TEST-634]]

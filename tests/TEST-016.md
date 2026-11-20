@@ -2,7 +2,7 @@
 
 ## Stimulus
 
-Member commit: vi-history-suite `645ae2add8ff8495ab9852cbc8a59917b87c2e8d`. Run these steps in a clean checkout of it, on linux-x64:
+Member commit: vi-history-suite `d7e47032eed0c258c78347e67d7fbe578beadf81`. Run these steps in a clean checkout of it, on linux-x64:
 
 1. `npm ci`
 2. `npx vitest run tests/unit/openViHistoryCommand.test.ts tests/unit/viHistoryService.test.ts`
@@ -37,5 +37,3 @@ Each test case below passes at the member commit. Linked requirements, not verif
 - `tests/unit/viHistoryService.test.ts` › viHistoryService repository-root normalization branches (VHS-REQ-006, VHS-REQ-061) › matches a filesystem-root repository whose path normalizes to "/"
 - `tests/unit/viHistoryService.test.ts` › viHistoryService repository-root normalization branches (VHS-REQ-006, VHS-REQ-061) › compares repository roots case-insensitively on a win32 host
 - `tests/unit/viHistoryService.test.ts` › viHistoryService repository-root normalization branches (VHS-REQ-006, VHS-REQ-061) › resolves the repository root through the Git CLI when no Git API is present
-
-Not verified here: `tests/integration/suite/extensionHost.test.ts`: it needs a VS Code extension host, which the evidence does not run.

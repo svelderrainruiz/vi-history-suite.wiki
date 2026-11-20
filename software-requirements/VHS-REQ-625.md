@@ -46,6 +46,11 @@ library for side-by-side comparison.
 - `tests/unit/comparisonReportPreflight.test.ts`
 - `tests/unit/comparisonReportPacket.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonReportPreflight.test.ts`
+- `tests/unit/comparisonReportPacket.test.ts`
+
 ## Change Guidance
 
 - Keep the disclosure factual; do not claim a specific comparison defect that
@@ -53,4 +58,4 @@ library for side-by-side comparison.
 
 ## TestID
 
-
+[[TEST-625]]

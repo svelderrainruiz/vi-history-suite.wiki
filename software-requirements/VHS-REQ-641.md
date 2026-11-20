@@ -94,6 +94,14 @@ can be reviewed before they are committed.
 - `tests/unit/comparisonReportArchive.test.ts`
 - `tests/unit/multiReportDashboard.test.ts`
 
+## Evidence Files
+
+- `tests/unit/viHistoryModel.test.ts`
+- `tests/unit/worktreeSnapshotIndex.test.ts`
+- `tests/unit/comparisonReportArchive.test.ts`
+- `tests/unit/multiReportDashboard.test.ts`
+- 5 further cited test file(s) are omitted by the page-margin cap, see docs/testing/wiki-stub-reasons.json.
+
 ## Change Guidance
 
 - Keep the working-tree side read-only (never write to the user's working
@@ -104,4 +112,4 @@ can be reviewed before they are committed.
 
 ## TestID
 
-
+[[TEST-641]]

@@ -47,6 +47,10 @@ or acting surface and imports nothing that pulls in the VS Code extension host.
 
 - `tests/unit/repoGovernanceMcpScript.test.ts`
 
+## Evidence Files
+
+- `tests/unit/repoGovernanceMcpScript.test.ts`
+
 ## Change Guidance
 
 - Keep the server read-only and dependency-free; expose new ground-truth as
@@ -54,4 +58,4 @@ or acting surface and imports nothing that pulls in the VS Code extension host.
 
 ## TestID
 
-
+[[TEST-693]]

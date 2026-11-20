@@ -69,6 +69,11 @@ preview-cache fabric.
 - `tests/unit/viPreviewCacheBundle.test.ts`
 - `tests/unit/viPreviewCacheBundleCli.test.ts`
 
+## Evidence Files
+
+- `tests/unit/viPreviewCacheBundle.test.ts`
+- `tests/unit/viPreviewCacheBundleCli.test.ts`
+
 ## Change Guidance
 
 - Keep the bundle self-describing and content-addressed; extend the manifest
@@ -78,4 +83,4 @@ preview-cache fabric.
 
 ## TestID
 
-
+[[TEST-672]]

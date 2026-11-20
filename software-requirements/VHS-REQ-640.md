@@ -49,6 +49,11 @@ without issuing one sub-resource request per image.
 - `tests/unit/comparisonReportExecutionPlan.test.ts`
 - `tests/unit/comparisonReportAction.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonReportExecutionPlan.test.ts`
+- `tests/unit/comparisonReportAction.test.ts`
+
 ## Change Guidance
 
 - Keep the single-file report type applied uniformly across providers; do not
@@ -58,4 +63,4 @@ without issuing one sub-resource request per image.
 
 ## TestID
 
-
+[[TEST-640]]

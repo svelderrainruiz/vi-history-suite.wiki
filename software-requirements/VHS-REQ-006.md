@@ -45,10 +45,17 @@ modifying commits.
 - `tests/unit/viHistoryService.test.ts`
 - `tests/unit/gitCli.test.ts`
 
+## Evidence Files
+
+- `tests/unit/openViHistoryCommand.test.ts`
+- `tests/unit/viHistoryModel.test.ts`
+- `tests/unit/viHistoryService.test.ts`
+- `tests/unit/gitCli.test.ts`
+
 ## Change Guidance
 
 - Keep eligibility stricter than menu visibility hints.
 
 ## TestID
 
-
+[[TEST-006]]

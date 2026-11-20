@@ -46,6 +46,11 @@ selected file.
 - `tests/integration/suite/extensionHost.test.ts`
 - `tests/unit/viHistoryService.test.ts`
 
+## Evidence Files
+
+- `tests/unit/openViHistoryCommand.test.ts`
+- `tests/unit/viHistoryService.test.ts`
+
 ## Change Guidance
 
 - Keep user-facing stops explicit instead of silent.

@@ -54,6 +54,10 @@ and fails closed when its record does not satisfy that contract.
 - `tests/unit/devHostLoop.test.ts`
 - `tests/unit/runDevHostCli.test.ts`
 
+## Evidence Files
+
+- `tests/unit/checkBuildInfoIntegrityScript.test.ts`
+
 ## Change Guidance
 
 - Keep the gate driving the real generator (not a fixture) so it proves the
@@ -61,4 +65,4 @@ and fails closed when its record does not satisfy that contract.
 
 ## TestID
 
-
+[[TEST-683]]

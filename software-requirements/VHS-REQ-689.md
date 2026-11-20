@@ -47,6 +47,10 @@ the transport wiring around the covered protocol core is itself verifiable.
 
 - `tests/unit/runViSemanticMcpServer.test.ts`
 
+## Evidence Files
+
+- `tests/unit/runViSemanticMcpServer.test.ts`
+
 ## Change Guidance
 
 - Keep the entrypoint a thin stream-framing shell over the injected handler:
@@ -56,4 +60,4 @@ the transport wiring around the covered protocol core is itself verifiable.
 
 ## TestID
 
-
+[[TEST-689]]

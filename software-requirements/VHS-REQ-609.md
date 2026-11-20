@@ -88,6 +88,12 @@ no automatic trigger.
 - `manual:marketplace-release-environment-setup`
 - `manual:marketplace-release-tag-dispatch`
 
+## Evidence Files
+
+- `tests/unit/branchGovernanceWorkflow.test.ts`
+- `tests/unit/marketplaceReleaseWorkflow.test.ts`
+- `tests/unit/marketplaceListingVerification.test.ts`
+
 ## Change Guidance
 
 - Do not publish from branch refs; tag the merged `main` commit and publish
@@ -95,4 +101,4 @@ no automatic trigger.
 
 ## TestID
 
-
+[[TEST-609]]

@@ -67,6 +67,12 @@ content digest changes.
 - `tests/unit/verifyDevToolsReleaseScript.test.ts`
 - `tests/unit/devToolsReleaseWorkflow.test.ts`
 
+## Evidence Files
+
+- `tests/unit/buildDevToolsReleaseScript.test.ts`
+- `tests/unit/verifyDevToolsReleaseScript.test.ts`
+- `tests/unit/devToolsReleaseWorkflow.test.ts`
+
 ## Change Guidance
 
 - Keep the content digest deterministic (sorted inputs, normalized archive
@@ -76,4 +82,4 @@ content digest changes.
 
 ## TestID
 
-
+[[TEST-667]]

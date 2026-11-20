@@ -69,6 +69,10 @@ behavior.
 - `tests/unit/vagrantEmptySwapSpike.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/vagrantEmptySwapSpike.test.ts`
+
 ## Change Guidance
 
 - This spike answers a feasibility question for the gated ML research track
@@ -79,4 +83,4 @@ behavior.
 
 ## TestID
 
-
+[[TEST-706]]

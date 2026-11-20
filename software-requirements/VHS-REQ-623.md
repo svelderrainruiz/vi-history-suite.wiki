@@ -93,6 +93,12 @@ readable).
 - `tests/unit/runWindowsRuntimeMatrixScript.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonReportRuntimeExecution.test.ts`
+- `tests/unit/localRuntimeSettingsCli.test.ts`
+- `tests/unit/runWindowsRuntimeMatrixScript.test.ts`
+
 ## Change Guidance
 
 - Treat absent `server.tcp.enabled` on Windows as enabled; do not

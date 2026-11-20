@@ -69,6 +69,10 @@ to fix it instead of falling back to the generic host-runtime guidance.
 - `tests/unit/comparisonRuntimeDoctor.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonRuntimeDoctor.test.ts`
+
 ## Change Guidance
 
 - Keep the VI Server detection itself in the [[VHS-REQ-623]] / [[VHS-REQ-156]]
@@ -83,4 +87,4 @@ to fix it instead of falling back to the generic host-runtime guidance.
 
 ## TestID
 
-
+[[TEST-628]]

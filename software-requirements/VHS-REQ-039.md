@@ -45,6 +45,12 @@ packet for the selected VI.
 - `tests/unit/packageManifest.test.ts`
 - `tests/integration/suite/extensionHost.test.ts`
 
+## Evidence Files
+
+- `tests/unit/historyReviewPacket.test.ts`
+- `tests/unit/openViHistoryCommand.test.ts`
+- `tests/unit/historyPanelTracker.test.ts`
+
 ## Change Guidance
 
 - Keep copied review packets grounded in the same model the panel renders.

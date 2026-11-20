@@ -94,6 +94,12 @@ blocked-runtime comparison report ([[VHS-REQ-621]]).
 - `tests/unit/extensionActivationLazySideEffects.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/runtimeAvailabilityNotice.test.ts`
+- `tests/unit/comparisonReportRuntimeExecution.test.ts`
+- `tests/unit/extensionActivationLazySideEffects.test.ts`
+
 ## Change Guidance
 
 - Keep the gate window-free and keyed on the running-process bitness signal;
@@ -105,4 +111,4 @@ blocked-runtime comparison report ([[VHS-REQ-621]]).
 
 ## TestID
 
-
+[[TEST-636]]

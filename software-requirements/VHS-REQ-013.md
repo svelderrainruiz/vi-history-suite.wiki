@@ -41,6 +41,10 @@ invocation time.
 - `tests/unit/openViHistoryCommand.test.ts`
 - `tests/unit/packageManifest.test.ts`
 
+## Evidence Files
+
+- `tests/unit/openViHistoryCommand.test.ts`
+
 ## Change Guidance
 
 - Keep command-time validation conservative even when manifest menu hints stay
@@ -48,4 +52,4 @@ invocation time.
 
 ## TestID
 
-
+[[TEST-013]]

@@ -67,6 +67,11 @@ absent, the ini unreadable, or written by LabVIEW only on clean exit).
 - `tests/unit/comparisonRuntimeDoctor.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonReportRuntimeExecution.test.ts`
+- `tests/unit/comparisonRuntimeDoctor.test.ts`
+
 ## Change Guidance
 
 - Keep VI Server enablement guidance pointed at the manual LabVIEW
@@ -79,4 +84,4 @@ absent, the ini unreadable, or written by LabVIEW only on clean exit).
 
 ## TestID
 
-
+[[TEST-630]]

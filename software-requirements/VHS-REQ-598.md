@@ -65,10 +65,16 @@ read-only, trusted-ref-only, and run on a runner labeled
 - `tests/unit/requirementsDocs.test.ts`
 - `manual:trusted-windows-labview-runner-dispatch`
 
+## Evidence Files
+
+- `tests/unit/windowsLabviewMaintainerWorkflow.test.ts`
+- `tests/unit/checkMaintainerRunnerPrerequisites.test.ts`
+- `tests/unit/integrationHostRuntime.test.ts`
+
 ## Change Guidance
 
 - Do not run self-hosted validation on arbitrary pull request code.
 
 ## TestID
 
-
+[[TEST-598]]

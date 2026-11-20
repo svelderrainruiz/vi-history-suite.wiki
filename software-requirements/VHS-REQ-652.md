@@ -60,10 +60,15 @@ read-only, trusted-ref-only, and run on a runner labeled
 - `tests/unit/requirementsDocs.test.ts`
 - `manual:trusted-linux-labview-runner-dispatch`
 
+## Evidence Files
+
+- `tests/unit/linuxLabviewMaintainerWorkflow.test.ts`
+- `tests/unit/checkMaintainerRunnerPrerequisites.test.ts`
+
 ## Change Guidance
 
 - Do not run self-hosted validation on arbitrary pull request code.
 
 ## TestID
 
-
+[[TEST-652]]

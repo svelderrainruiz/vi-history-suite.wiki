@@ -68,6 +68,13 @@ single-file HTML ([[VHS-REQ-640]]) and is not configurable.
 - `tests/unit/openRuntimeReportPanelCommand.test.ts`
 - `tests/unit/comparisonReportOptionSelection.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonReportExecutionPlan.test.ts`
+- `tests/unit/runtimeReportPanel.test.ts`
+- `tests/unit/comparisonReportOptionSelection.test.ts`
+- 2 further cited test file(s) are omitted by the page-margin cap, see docs/testing/wiki-stub-reasons.json.
+
 ## Change Guidance
 
 - Keep the difference-suppression flag names aligned with the LabVIEWCLI
@@ -77,4 +84,4 @@ single-file HTML ([[VHS-REQ-640]]) and is not configurable.
 
 ## TestID
 
-[[TEST-620]]
+[[TEST-620]], [[TEST-645]]

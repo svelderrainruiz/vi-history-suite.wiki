@@ -56,6 +56,12 @@ dependency-injected so they are unit-verifiable without a live VS Code session.
 - `tests/unit/runtimeSettingsLiveSessionProbePacket.test.ts`
 - `tests/unit/runtimeSettingsLiveSessionSafeRestore.test.ts`
 
+## Evidence Files
+
+- `tests/unit/runtimeSettingsLiveSessionProbe.test.ts`
+- `tests/unit/runtimeSettingsLiveSessionProbePacket.test.ts`
+- `tests/unit/runtimeSettingsLiveSessionSafeRestore.test.ts`
+
 ## Change Guidance
 
 - Keep the probe command uncontributed and its drift/persist/restore boundaries
@@ -65,4 +71,4 @@ dependency-injected so they are unit-verifiable without a live VS Code session.
 
 ## TestID
 
-
+[[TEST-687]]

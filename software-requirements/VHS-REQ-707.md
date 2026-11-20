@@ -84,6 +84,21 @@ The full text is in [[VHS-REQ-707-Acceptance-Criteria-Part-1]], [[VHS-REQ-707-Ac
 - `tests/unit/labviewLaunchTiming.test.ts`
 - `tests/unit/mprrSharedContract.test.ts`
 
+## Evidence Files
+
+- `tests/unit/mirrorModeGovernance.test.ts`
+- `tests/unit/mirrorCapabilityFingerprint.test.ts`
+- `tests/unit/mirrorLeftProducer.test.ts`
+- `tests/unit/renderFirstRunPerfmonScript.test.ts`
+- `tests/unit/perfmonTdmsModel.test.ts`
+- `tests/unit/firstRunPerfmonPipeline.test.ts`
+- `tests/unit/perfmonCaptureScript.test.ts`
+- `tests/unit/perfmonMprrSync.test.ts`
+- `tests/unit/perStateRunAnalytics.test.ts`
+- `tests/unit/crossRuntimePerfDiff.test.ts`
+- `tests/unit/mprrSharedContract.test.ts`
+- 10 further cited test file(s) are omitted by the page-margin cap, see docs/testing/wiki-stub-reasons.json.
+
 ## Change Guidance
 
 - This is a governance-foundation requirement: keep the documented invariants
@@ -94,4 +109,4 @@ The full text is in [[VHS-REQ-707-Acceptance-Criteria-Part-1]], [[VHS-REQ-707-Ac
 
 ## TestID
 
-
+[[TEST-707]]

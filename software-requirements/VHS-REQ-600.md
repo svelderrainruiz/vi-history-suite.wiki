@@ -52,10 +52,14 @@ issue metadata at the organization repository.
 - `tests/unit/requirementsDocs.test.ts`
 - `external:vscode-marketplace-svelderrainruiz.vi-history-suite`
 
+## Evidence Files
+
+- `tests/unit/publicDocSourceLinks.test.ts`
+
 ## Change Guidance
 
 - Do not change Marketplace identity as part of normal source migration work.
 
 ## TestID
 
-
+[[TEST-600]]

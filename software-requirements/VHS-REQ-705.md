@@ -68,6 +68,10 @@ available rather than degrading silently to a read-only subset.
 - `tests/unit/copilotSetupStepsTemplate.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/copilotSetupStepsTemplate.test.ts`
+
 ## Change Guidance
 
 - The setup-steps template and the repo-settings MCP JSON in the runbook must
@@ -79,4 +83,4 @@ available rather than degrading silently to a read-only subset.
 
 ## TestID
 
-
+[[TEST-705]]

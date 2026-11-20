@@ -36,6 +36,10 @@ whenever Git commands return path lists.
 
 - `tests/unit/gitCli.test.ts`
 
+## Evidence Files
+
+- `tests/unit/gitCli.test.ts`
+
 ## Change Guidance
 
 - Do not switch to newline parsing for Git path lists, and do not treat this
@@ -44,4 +48,4 @@ whenever Git commands return path lists.
 
 ## TestID
 
-
+[[TEST-007]]

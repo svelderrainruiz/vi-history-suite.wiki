@@ -68,6 +68,13 @@ gates nothing by default.
 - `tests/unit/marketplaceReleaseWorkflow.test.ts`
 - `tests/unit/branchGovernanceWorkflow.test.ts`
 
+## Evidence Files
+
+- `tests/unit/supplyChainStateScript.test.ts`
+- `tests/unit/releaseReadinessScript.test.ts`
+- `tests/unit/marketplaceReleaseWorkflow.test.ts`
+- `tests/unit/branchGovernanceWorkflow.test.ts`
+
 ## Change Guidance
 
 - Keep the read-model non-gating by default and its JSON packet
@@ -76,4 +83,4 @@ gates nothing by default.
 
 ## TestID
 
-
+[[TEST-668]]

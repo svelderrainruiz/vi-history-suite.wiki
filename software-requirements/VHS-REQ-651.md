@@ -62,6 +62,11 @@ the Command Palette, or the raw setting.
 - `tests/unit/packageManifest.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/openRuntimeReportPanelCommand.test.ts`
+- `tests/unit/extensionActivationLazySideEffects.test.ts`
+
 ## Change Guidance
 
 - Keep the container image selection co-located with the docker provider choice
@@ -70,4 +75,4 @@ the Command Palette, or the raw setting.
 
 ## TestID
 
-
+[[TEST-651]]

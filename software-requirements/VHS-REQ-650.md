@@ -96,6 +96,14 @@ substituting a different version.
 - `tests/unit/pickContainerImageVersionCommand.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonRuntimeLocator.test.ts`
+- `tests/unit/comparisonRuntimeDoctor.test.ts`
+- `tests/unit/comparisonReportAction.test.ts`
+- `tests/unit/openViHistoryCommand.test.ts`
+- `tests/unit/pickContainerImageVersionCommand.test.ts`
+
 ## Change Guidance
 
 - Preserve the fail-closed runtime contract (VHS-SYS-REQ-007): a
@@ -105,4 +113,4 @@ substituting a different version.
 
 ## TestID
 
-
+[[TEST-650]]

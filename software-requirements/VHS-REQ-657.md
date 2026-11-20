@@ -99,6 +99,13 @@ image already determines the LabVIEW version.
 - `tests/unit/openRuntimeReportPanelCommand.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/containerImageCatalog.test.ts`
+- `tests/unit/runtimeSettingsSeed.test.ts`
+- `tests/unit/pickRuntimeProviderCommand.test.ts`
+- 5 further cited test file(s) are omitted by the page-margin cap, see docs/testing/wiki-stub-reasons.json.
+
 ## Change Guidance
 
 - Keep the headless mechanism tied to the image year (`-Headless` for 2026 Q1+,
@@ -111,4 +118,4 @@ image already determines the LabVIEW version.
 
 ## TestID
 
-
+[[TEST-657]]

@@ -35,10 +35,14 @@ Explorer context and editor title context menus for trusted LabVIEW-like files.
 
 - `tests/unit/packageManifest.test.ts`
 
+## Evidence Files
+
+- None: reason code generic-evidence-only, see docs/testing/wiki-stub-reasons.json.
+
 ## Change Guidance
 
 - Runtime eligibility must remain stricter than these visible menu hints.
 
 ## TestID
 
-
+[[TEST-004]]

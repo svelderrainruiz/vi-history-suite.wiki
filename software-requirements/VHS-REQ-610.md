@@ -57,6 +57,18 @@ into a single HTML surface.
 - `tests/unit/reviewDecisionRecord.test.ts`
 - `tests/unit/reviewScenarioSupportPolicy.test.ts`
 
+## Evidence Files
+
+- `tests/unit/dashboardEtaAccuracy.test.ts`
+- `tests/unit/niComparisonReportParser.test.ts`
+- `tests/unit/comparisonReportArchive.test.ts`
+- `tests/unit/dashboardLatestRun.test.ts`
+- `tests/unit/multiReportDashboard.test.ts`
+- `tests/unit/multiReportDashboardAction.test.ts`
+- `tests/unit/retainedDashboardEvidence.test.ts`
+- `tests/unit/reviewDecisionRecord.test.ts`
+- `tests/unit/reviewScenarioSupportPolicy.test.ts`
+
 ## Change Guidance
 
 - Keep dashboard behavior concentrated on evidence aggregation and review, not

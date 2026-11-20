@@ -35,10 +35,14 @@ non-file URI schemes and truncate the probe to the minimum detection header.
 
 - `tests/unit/viMagicWrapper.test.ts`
 
+## Evidence Files
+
+- `tests/unit/viMagicWrapper.test.ts`
+
 ## Change Guidance
 
 - Preserve remote and virtual workspace compatibility.
 
 ## TestID
 
-
+[[TEST-011]]

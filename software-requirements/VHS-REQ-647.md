@@ -49,6 +49,11 @@ platform and the supported year floor through the [[VHS-REQ-646]] model.
 - `tests/unit/pickContainerImageVersionCommand.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/containerImageCatalog.test.ts`
+- `tests/unit/pickContainerImageVersionCommand.test.ts`
+
 ## Change Guidance
 
 - Keep the request anonymous, read-only, and bounded; never add credentials or
@@ -56,4 +61,4 @@ platform and the supported year floor through the [[VHS-REQ-646]] model.
 
 ## TestID
 
-
+[[TEST-647]]

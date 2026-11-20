@@ -47,6 +47,10 @@ reality before any write capability is enabled.
 
 - `tests/unit/controlPlaneBoardSyncScript.test.ts`
 
+## Evidence Files
+
+- `tests/unit/controlPlaneBoardSyncScript.test.ts`
+
 ## Change Guidance
 
 - This command must never write to the board. Keep it a read-only mirror of the
@@ -54,4 +58,4 @@ reality before any write capability is enabled.
 
 ## TestID
 
-
+[[TEST-695]]

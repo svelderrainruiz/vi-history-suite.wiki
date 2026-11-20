@@ -77,6 +77,11 @@ for the not-installed case.
 - `tests/unit/openViHistoryCommand.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonReportAction.test.ts`
+- `tests/unit/openViHistoryCommand.test.ts`
+
 ## Change Guidance
 
 - Scope strictly to the not-installed case; never suppress diagnostics for
@@ -87,4 +92,4 @@ for the not-installed case.
 
 ## TestID
 
-
+[[TEST-643]]

@@ -68,6 +68,11 @@ the distribution slice of the preview-cache fabric.
 - `tests/unit/viPreviewCacheExchange.test.ts`
 - `tests/unit/viPreviewCacheExchangeCli.test.ts`
 
+## Evidence Files
+
+- `tests/unit/viPreviewCacheExchange.test.ts`
+- `tests/unit/viPreviewCacheExchangeCli.test.ts`
+
 ## Change Guidance
 
 - Keep the exchange content-addressed and idempotent; reuse the dev-tools
@@ -77,4 +82,4 @@ the distribution slice of the preview-cache fabric.
 
 ## TestID
 
-
+[[TEST-673]]

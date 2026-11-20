@@ -73,6 +73,10 @@ never surfaces an error.
 - `tests/unit/requirementsDocs.test.ts`
 - `manual:warm-changed-vi-caches`
 
+## Evidence Files
+
+- `tests/unit/viChangeWarmScheduler.test.ts`
+
 ## Change Guidance
 
 - Warming must stay Docker-only, opt-in, and best-effort: never launch host
@@ -82,4 +86,4 @@ never surfaces an error.
 
 ## TestID
 
-
+[[TEST-664]]

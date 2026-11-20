@@ -46,6 +46,10 @@ hosted-CI hypervisor dependency.
 - `tests/unit/packageManifest.test.ts`
 - `manual:vagrant-validate-when-installed`
 
+## Evidence Files
+
+- None: reason code generic-evidence-only, see docs/testing/wiki-stub-reasons.json.
+
 ## Change Guidance
 
 - Keep Vagrant useful for humans and free of any hosted-CI hypervisor
@@ -54,4 +58,4 @@ hosted-CI hypervisor dependency.
 
 ## TestID
 
-
+[[TEST-599]]

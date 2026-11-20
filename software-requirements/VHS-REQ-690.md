@@ -48,6 +48,10 @@ unit-coverage risk gate.
 
 - `tests/unit/checkIntegrationCoverageLaneScript.test.ts`
 
+## Evidence Files
+
+- `tests/unit/checkIntegrationCoverageLaneScript.test.ts`
+
 ## Change Guidance
 
 - Never give the lane a write token or a push/PR trigger; untrusted code must
@@ -56,4 +60,4 @@ unit-coverage risk gate.
 
 ## TestID
 
-
+[[TEST-690]]

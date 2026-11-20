@@ -78,6 +78,11 @@ explicit key.
 - `tests/unit/runtimeAvailabilityNotice.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/extensionActivationLazySideEffects.test.ts`
+- `tests/unit/runtimeAvailabilityNotice.test.ts`
+
 ## Change Guidance
 
 - Keep the strict explicit-`True` rule open-gate-only; the compare-time
@@ -90,4 +95,4 @@ explicit key.
 
 ## TestID
 
-
+[[TEST-631]]

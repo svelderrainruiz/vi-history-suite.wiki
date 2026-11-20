@@ -2,10 +2,10 @@
 
 ## Stimulus
 
-Member commit: vi-history-suite `645ae2add8ff8495ab9852cbc8a59917b87c2e8d`. Run these steps in a clean checkout of it, on linux-x64:
+Member commit: vi-history-suite `d7e47032eed0c258c78347e67d7fbe578beadf81`. Run these steps in a clean checkout of it, on linux-x64:
 
 1. `npm ci`
-2. `npx vitest run tests/unit/runtimeAvailabilityNotice.test.ts tests/unit/runtimeCommands.test.ts tests/unit/runtimeAvailabilityWatcher.test.ts tests/unit/extensionActivationLazySideEffects.test.ts tests/unit/requirementsDocs.test.ts`
+2. `npx vitest run tests/unit/runtimeAvailabilityNotice.test.ts tests/unit/runtimeCommands.test.ts tests/unit/runtimeAvailabilityWatcher.test.ts tests/unit/extensionActivationLazySideEffects.test.ts`
 
 ## Required observation
 
@@ -68,4 +68,3 @@ Each test case below passes at the member commit. Linked requirements, not verif
 - `tests/unit/extensionActivationLazySideEffects.test.ts` › extension activation lazy side effects › admits CLI preparation command in untrusted workspaces as a low-risk path (VHS-REQ-012.4)
 - `tests/unit/extensionActivationLazySideEffects.test.ts` › extension activation lazy side effects › reports missing global storage before materializing the local runtime settings CLI
 - `tests/unit/extensionActivationLazySideEffects.test.ts` › extension activation lazy side effects › resolves lazy runtime for VI History open in untrusted workspaces without starting indexing
-- `tests/unit/requirementsDocs.test.ts`

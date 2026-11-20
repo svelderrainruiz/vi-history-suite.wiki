@@ -236,6 +236,19 @@ preview as uncorrelated rather than fabricating a link.
 - `tests/unit/viSemanticSchemas.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/viPreviewComparisonCorrelation.test.ts`
+- `tests/unit/viSemanticPrReview.test.ts`
+- `tests/unit/viPreviewPairProvider.test.ts`
+- `tests/unit/viSemanticPrReviewWorkflow.test.ts`
+- `tests/unit/viPreviewCacheWarmerCli.test.ts`
+- `tests/unit/coordinateFramesAcceptance.test.ts`
+- `tests/unit/comparisonDetailItemGeometry.test.ts`
+- `tests/unit/viLatentCorpusSample.test.ts`
+- `tests/unit/viSemanticSchemas.test.ts`
+- 3 further cited test file(s) are omitted by the page-margin cap, see docs/testing/wiki-stub-reasons.json.
+
 ## Change Guidance
 
 - Keep the correlation surface-level and deterministic until the
@@ -246,4 +259,4 @@ preview as uncorrelated rather than fabricating a link.
 
 ## TestID
 
-
+[[TEST-703]]

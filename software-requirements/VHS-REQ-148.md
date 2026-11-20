@@ -60,6 +60,17 @@ exit code, duration, stdout, stderr, report presence, and failure reason.
 - `tests/unit/windowsContainerLabviewCliScript.test.ts`
 - `tests/unit/linuxContainerLabviewCliScript.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonReportRuntimeExecution.test.ts`
+- `tests/unit/comparisonReportPacket.test.ts`
+- `tests/unit/comparisonReportAction.test.ts`
+- `tests/unit/comparisonRuntimeDoctor.test.ts`
+- `tests/unit/diagnosticsRecorder.test.ts`
+- `tests/unit/labviewCliIni.test.ts`
+- `tests/unit/windowsContainerLabviewCliScript.test.ts`
+- `tests/unit/linuxContainerLabviewCliScript.test.ts`
+
 ## Change Guidance
 
 - Treat external tool execution as evidence-producing, not inherently

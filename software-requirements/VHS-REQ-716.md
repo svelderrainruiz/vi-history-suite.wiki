@@ -73,6 +73,12 @@ reads from.
 - `tests/unit/viSemanticComparisonMcp.test.ts`
 - `tests/unit/viSemanticMcpServerDeps.test.ts`
 
+## Evidence Files
+
+- `tests/unit/lvkitViScanStore.test.ts`
+- `tests/unit/viSemanticComparisonMcp.test.ts`
+- `tests/unit/viSemanticMcpServerDeps.test.ts`
+
 ## Change Guidance
 
 - Keep the store content-addressed by (VI path, content signature) under the
@@ -85,4 +91,4 @@ reads from.
 
 ## TestID
 
-
+[[TEST-716]]

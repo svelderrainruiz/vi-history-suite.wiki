@@ -48,6 +48,10 @@ Marketplace.
 - `tests/unit/requirementsDocs.test.ts`
 - `manual:diagnostic-test-vsix-dispatch`
 
+## Evidence Files
+
+- `tests/unit/packageTestVsixWorkflow.test.ts`
+
 ## Change Guidance
 
 - Keep this as diagnostic reporter support only; do not convert GitHub
@@ -56,4 +60,4 @@ Marketplace.
 
 ## TestID
 
-
+[[TEST-608]]

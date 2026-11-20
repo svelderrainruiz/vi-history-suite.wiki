@@ -50,6 +50,10 @@ traceability and expresses a cross-operating-system performance-parity signal.
 
 - `tests/unit/mirrorMlRow.test.ts`
 
+## Evidence Files
+
+- `tests/unit/mirrorMlRow.test.ts`
+
 ## Change Guidance
 
 - Evolve the ml-row column contract additively (schema id
@@ -59,4 +63,4 @@ traceability and expresses a cross-operating-system performance-parity signal.
 
 ## TestID
 
-
+[[TEST-708]]

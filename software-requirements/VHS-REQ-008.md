@@ -39,6 +39,11 @@ minimum history eligibility for the selected file.
 - `tests/unit/viHistoryService.test.ts`
 - `tests/unit/viHistoryModel.test.ts`
 
+## Evidence Files
+
+- `tests/unit/gitCli.test.ts`
+- `tests/unit/viHistoryModel.test.ts`
+
 ## Change Guidance
 
 - Keep minimum eligibility reads scoped to the requested file rather than
@@ -46,4 +51,4 @@ minimum history eligibility for the selected file.
 
 ## TestID
 
-
+[[TEST-008]]

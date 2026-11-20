@@ -139,6 +139,14 @@ host uses Docker and therefore does not run the Vagrant release-attestation box
 - `manual:windows-hardening-host-matrix`
 - `manual:windows-perfmon-mprr-pipeline`
 
+## Evidence Files
+
+- `tests/unit/runWindowsRuntimeMatrixScript.test.ts`
+- `tests/unit/windowsPerfmonMprrPipeline.test.ts`
+- `tests/unit/timingStopwatchSurface.test.ts`
+- `tests/unit/timingCorrelationModel.test.ts`
+- `tests/unit/timingCorrelationSignature.test.ts`
+
 ## Change Guidance
 
 - Evolve the scenario manifest additively and keep every legacy alias resolving
@@ -149,4 +157,4 @@ host uses Docker and therefore does not run the Vagrant release-attestation box
 
 ## TestID
 
-
+[[TEST-713]]

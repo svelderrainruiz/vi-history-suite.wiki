@@ -38,10 +38,14 @@ the leading `RSRC` header bytes in addition to the offset-8 VI signature.
 - `tests/unit/viMagic.test.ts`
 - `tests/unit/packageManifest.test.ts`
 
+## Evidence Files
+
+- `tests/unit/viMagic.test.ts`
+
 ## Change Guidance
 
 - Keep strict mode opt-in unless a separate requirement changes the default.
 
 ## TestID
 
-
+[[TEST-003]]

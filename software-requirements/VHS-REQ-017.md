@@ -61,6 +61,12 @@ and choose a pair to compare.
 - `tests/unit/runtimeReportPanel.test.ts`
 - `tests/integration/suite/extensionHost.test.ts`
 
+## Evidence Files
+
+- `tests/unit/viHistoryModel.test.ts`
+- `tests/unit/historyPanelRendering.test.ts`
+- `tests/unit/runtimeReportPanel.test.ts`
+
 ## Change Guidance
 
 - Do not replace factual Git content with inferred summaries. Keep the panel

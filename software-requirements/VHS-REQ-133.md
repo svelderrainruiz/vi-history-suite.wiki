@@ -57,6 +57,13 @@ initiate comparison through an explicit selected/base pair action.
 - `tests/unit/comparisonReportAction.test.ts`
 - `tests/integration/suite/extensionHost.test.ts`
 
+## Evidence Files
+
+- `tests/unit/explicitComparePairWorkflow.test.ts`
+- `tests/unit/openViHistoryCommand.test.ts`
+- `tests/unit/comparisonReportPreflight.test.ts`
+- `tests/unit/comparisonReportAction.test.ts`
+
 ## Change Guidance
 
 - Keep pair selection explicit and reviewable.

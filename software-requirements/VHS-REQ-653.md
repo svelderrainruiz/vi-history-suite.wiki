@@ -97,6 +97,14 @@ invokes `labviewViHistory.pickRuntimeProvider`.
 - `manual:windows-runtime-matrix-version-conflict-dispatch`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonRuntimeLocator.test.ts`
+- `tests/unit/comparisonRuntimeDoctor.test.ts`
+- `tests/unit/comparisonReportAction.test.ts`
+- `tests/unit/openViHistoryCommand.test.ts`
+- `tests/unit/runWindowsRuntimeMatrixScript.test.ts`
+
 ## Change Guidance
 
 - Keep year inference best-effort and never block on an unknown running year.
@@ -107,4 +115,4 @@ invokes `labviewViHistory.pickRuntimeProvider`.
 
 ## TestID
 
-[[TEST-621]]
+[[TEST-621]], [[TEST-653]]

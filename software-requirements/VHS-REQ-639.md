@@ -50,6 +50,11 @@ for each retained revision in place of the adjacent-pair chronology column.
 - `tests/unit/historyPanelRendering.test.ts`
 - `tests/integration/suite/extensionHost.test.ts`
 
+## Evidence Files
+
+- `tests/unit/gitCli.test.ts`
+- `tests/unit/historyPanelRendering.test.ts`
+
 ## Change Guidance
 
 - Keep panel content factual; render Git commit text without inferred

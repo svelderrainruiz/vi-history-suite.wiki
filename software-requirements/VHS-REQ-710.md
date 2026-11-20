@@ -147,6 +147,19 @@ remediation.
 - `tests/unit/mprrStopwatchSurfaceRenderer.test.ts`
 - `tests/unit/mprrSharedContract.test.ts`
 
+## Evidence Files
+
+- `tests/unit/labviewContainerDiagnostics.test.ts`
+- `tests/unit/diagnoseLabviewContainerScript.test.ts`
+- `tests/unit/syncPatternFailureSignature.test.ts`
+- `tests/unit/mprrCalibrationSurface.test.ts`
+- `tests/unit/mprrCalibrationSurfaceRenderer.test.ts`
+- `tests/unit/mprrAgentFeedbackCrossCheck.test.ts`
+- `tests/unit/mprrStripImageDecoder.test.ts`
+- `tests/unit/stopwatchCaptureAccuracy.test.ts`
+- `tests/unit/mprrStopwatchSurfaceRenderer.test.ts`
+- `tests/unit/mprrSharedContract.test.ts`
+
 ## Change Guidance
 
 - Evolve the diagnostics contract additively (schema id
@@ -156,4 +169,4 @@ remediation.
 
 ## TestID
 
-
+[[TEST-710]]

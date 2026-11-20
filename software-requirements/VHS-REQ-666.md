@@ -86,6 +86,11 @@ helper ([[VHS-REQ-599]] alignment).
 - `tests/unit/packageManifest.test.ts`
 - `manual:vagrant-validate-release`
 
+## Evidence Files
+
+- `tests/unit/marketplaceReleaseWorkflow.test.ts`
+- 1 further cited test file(s) are omitted by the page-margin cap, see docs/testing/wiki-stub-reasons.json.
+
 ## Change Guidance
 
 - Keep the mandatory attestation enforced through the committed ledger and the
@@ -95,4 +100,4 @@ helper ([[VHS-REQ-599]] alignment).
 
 ## TestID
 
-
+[[TEST-666]]

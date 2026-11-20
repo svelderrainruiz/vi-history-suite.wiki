@@ -71,6 +71,12 @@ and never acquire a slot.
 - `tests/unit/cycleMeter.test.ts`
 - `tests/unit/viPreviewExecution.test.ts`
 
+## Evidence Files
+
+- `tests/unit/localViServerAcquisitionLock.test.ts`
+- `tests/unit/cycleMeter.test.ts`
+- `tests/unit/viPreviewExecution.test.ts`
+
 ## Change Guidance
 
 - Keep the lock keyed by the local VI Server endpoint and container/docker
@@ -82,4 +88,4 @@ and never acquire a slot.
 
 ## TestID
 
-
+[[TEST-669]]

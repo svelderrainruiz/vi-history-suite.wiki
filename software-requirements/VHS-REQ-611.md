@@ -58,6 +58,12 @@ and page assets that ship with the extension.
 - `tests/integration/suite/extensionHost.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/bundledDocumentation.test.ts`
+- `tests/unit/bundledDocumentationAction.test.ts`
+- `tests/unit/extensionActivationLazySideEffects.test.ts`
+
 ## Change Guidance
 
 - Keep this requirement scoped to installed bundled documentation behavior and

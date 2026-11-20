@@ -111,6 +111,16 @@ unit-testable in isolation and reused by the Source Control hover
 - `tests/unit/requirementsDocs.test.ts`
 - `manual:vi-semantic-comparison-mcp-surface`
 
+## Evidence Files
+
+- `tests/unit/viSemanticModel.test.ts`
+- `tests/unit/viSemanticSchemas.test.ts`
+- `tests/unit/viComparisonModelCache.test.ts`
+- `tests/unit/viSemanticHistory.test.ts`
+- `tests/unit/viRepositoryIndex.test.ts`
+- `tests/unit/viSemanticMcpServerProvider.test.ts`
+- 3 further cited test file(s) are omitted by the page-margin cap, see docs/testing/wiki-stub-reasons.json.
+
 ## Change Guidance
 
 - Keep the MCP handler and model dependency-free and offline; never add VS
@@ -121,4 +131,4 @@ unit-testable in isolation and reused by the Source Control hover
 
 ## TestID
 
-
+[[TEST-662]]

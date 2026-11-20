@@ -73,6 +73,12 @@ unrecognized items are classified as unknown rather than force-fit.
 - `tests/unit/viSemanticSchemas.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/viChangeClassification.test.ts`
+- `tests/unit/viSemanticModel.test.ts`
+- `tests/unit/viSemanticSchemas.test.ts`
+
 ## Change Guidance
 
 - Extend the keyword map from real NI comparison reports, not synthetic guesses,
@@ -83,4 +89,4 @@ unrecognized items are classified as unknown rather than force-fit.
 
 ## TestID
 
-
+[[TEST-702]]

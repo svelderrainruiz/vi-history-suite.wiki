@@ -62,6 +62,14 @@ ineligibility message.
 - `tests/unit/packageManifest.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/extensionActivationLazySideEffects.test.ts`
+- `tests/unit/openViHistoryCommand.test.ts`
+- `tests/unit/viHistoryModel.test.ts`
+- `tests/unit/viHistoryService.test.ts`
+- `tests/unit/gitCli.test.ts`
+
 ## Change Guidance
 
 - Prefer selected-file Git and signature checks over background repository

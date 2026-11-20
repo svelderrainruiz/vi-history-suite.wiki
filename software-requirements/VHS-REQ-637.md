@@ -98,6 +98,12 @@ and bitness both match the selection remains admitted, preserving the
 - `tests/unit/extensionActivationLazySideEffects.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/runtimeAvailabilityNotice.test.ts`
+- `tests/unit/comparisonReportRuntimeExecution.test.ts`
+- `tests/unit/extensionActivationLazySideEffects.test.ts`
+
 ## Change Guidance
 
 - Keep the gate window-free and keyed on the running-process year signal,
@@ -110,4 +116,4 @@ and bitness both match the selection remains admitted, preserving the
 
 ## TestID
 
-
+[[TEST-637]]

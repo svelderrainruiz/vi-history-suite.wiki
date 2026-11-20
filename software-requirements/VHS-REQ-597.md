@@ -70,6 +70,11 @@ package sanity.
 - `tests/unit/requirementsDocs.test.ts`
 - `manual:github-actions-build-test-package`
 
+## Evidence Files
+
+- `tests/unit/branchGovernanceWorkflow.test.ts`
+- `tests/unit/docsLinkCheckScript.test.ts`
+
 ## Change Guidance
 
 - Keep branch governance inside the required hosted CI job so the public

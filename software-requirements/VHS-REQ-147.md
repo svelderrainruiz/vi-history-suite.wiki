@@ -38,6 +38,10 @@ left/right input paths before launching comparison tooling.
 
 - `tests/unit/comparisonReportRuntimeExecution.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonReportRuntimeExecution.test.ts`
+
 ## Change Guidance
 
 - Keep external tool invocations decoupled from Git blob access.

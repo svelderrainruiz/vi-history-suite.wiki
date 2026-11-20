@@ -64,6 +64,11 @@ location for viewing in an external browser.
 - `tests/unit/comparisonReportExport.test.ts`
 - `tests/unit/comparisonReportAction.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonReportExport.test.ts`
+- `tests/unit/comparisonReportAction.test.ts`
+
 ## Change Guidance
 
 - Keep the export limited to retained comparison evidence placed in an
@@ -73,4 +78,4 @@ location for viewing in an external browser.
 
 ## TestID
 
-
+[[TEST-626]]

@@ -58,6 +58,10 @@ output tree and runs through its own runner rather than the unit test gate.
 - `tests/unit/integrationHostStage.test.ts`
 - `tests/integration/suite/extensionHost.test.ts`
 
+## Evidence Files
+
+- `tests/unit/integrationHostStage.test.ts`
+
 ## Change Guidance
 
 - Keep the payload-staging functions pure so they stay unit-verifiable, and
@@ -66,4 +70,4 @@ output tree and runs through its own runner rather than the unit test gate.
 
 ## TestID
 
-
+[[TEST-685]]

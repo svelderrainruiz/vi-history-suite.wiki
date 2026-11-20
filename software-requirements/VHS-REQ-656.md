@@ -62,6 +62,11 @@ the user sees the extraction progress rather than a frozen percentage.
 - `tests/unit/requirementsDocs.test.ts`
 - `manual:windows-container-image-cold-pull-progress`
 
+## Evidence Files
+
+- `tests/unit/dockerImagePullProgress.test.ts`
+- `tests/unit/comparisonRuntimeLocator.test.ts`
+
 ## Change Guidance
 
 - Keep the phase figures monotonic and capped below 100% so the toast never
@@ -72,4 +77,4 @@ the user sees the extraction progress rather than a frozen percentage.
 
 ## TestID
 
-
+[[TEST-656]]

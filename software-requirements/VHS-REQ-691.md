@@ -47,6 +47,10 @@ governed and default-disabled, tracked separately under its own requirement.
 
 - `tests/unit/readRepoTruthScript.test.ts`
 
+## Evidence Files
+
+- `tests/unit/readRepoTruthScript.test.ts`
+
 ## Change Guidance
 
 - Keep read surfaces read-only and fail-closed-on-auth; introduce acting
@@ -54,4 +58,4 @@ governed and default-disabled, tracked separately under its own requirement.
 
 ## TestID
 
-
+[[TEST-691]]

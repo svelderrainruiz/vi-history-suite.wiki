@@ -79,6 +79,10 @@ constructed once at activation.
 
 - `tests/unit/previewTimeViScanTrigger.test.ts`
 
+## Evidence Files
+
+- `tests/unit/previewTimeViScanTrigger.test.ts`
+
 ## Change Guidance
 
 - Keep the trigger best-effort and pure: a scan or store failure must resolve
@@ -90,4 +94,4 @@ constructed once at activation.
 
 ## TestID
 
-
+[[TEST-717]]

@@ -36,10 +36,14 @@ probing when evaluating local file URIs.
 - `tests/unit/viFile.test.ts`
 - `tests/unit/viMagicWrapper.test.ts`
 
+## Evidence Files
+
+- `tests/unit/viFile.test.ts`
+
 ## Change Guidance
 
 - Keep indexing I/O bounded for large repositories.
 
 ## TestID
 
-
+[[TEST-010]]

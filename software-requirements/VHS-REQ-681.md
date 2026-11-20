@@ -55,6 +55,10 @@ cannot be silently deleted, renamed, or unwired.
 - `tests/unit/checkDevDependencies.test.ts`
 - `tests/unit/documentationWorkbenchGate.test.ts`
 
+## Evidence Files
+
+- `tests/unit/checkGovernanceGatesScript.test.ts`
+
 ## Change Guidance
 
 - Keep the manifest the single source of truth for governance gate wiring; do
@@ -62,4 +66,4 @@ cannot be silently deleted, renamed, or unwired.
 
 ## TestID
 
-
+[[TEST-681]]

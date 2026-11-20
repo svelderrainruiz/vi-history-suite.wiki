@@ -103,6 +103,10 @@ write is recorded for auditability.
 
 - `tests/unit/controlPlaneWriteScript.test.ts`
 
+## Evidence Files
+
+- `tests/unit/controlPlaneWriteScript.test.ts`
+
 ## Change Guidance
 
 - Never enable a tier by default; enablement is a committed, reviewed change.
@@ -111,4 +115,4 @@ write is recorded for auditability.
 
 ## TestID
 
-
+[[TEST-696]]

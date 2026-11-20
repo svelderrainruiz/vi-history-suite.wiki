@@ -89,6 +89,11 @@ without parsing the diagnostics packet.
 - `tests/unit/openViHistoryCommand.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonReportAction.test.ts`
+- `tests/unit/openViHistoryCommand.test.ts`
+
 ## Change Guidance
 
 - Scope strictly to the daemon-down case; never suppress diagnostics for
@@ -98,4 +103,4 @@ without parsing the diagnostics packet.
 
 ## TestID
 
-
+[[TEST-642]]

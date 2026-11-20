@@ -52,6 +52,14 @@ LabVIEWCLI, or comparison tooling is missing or unsupported.
 - `tests/unit/comparisonReportAction.test.ts`
 - `manual:runtime-discovery-missing-tool-check`
 
+## Evidence Files
+
+- `tests/unit/comparisonRuntimeLocator.test.ts`
+- `tests/unit/comparisonRuntimeDoctor.test.ts`
+- `tests/unit/comparisonReportPacket.test.ts`
+- `tests/unit/comparisonReportRuntimeExecution.test.ts`
+- `tests/unit/comparisonReportAction.test.ts`
+
 ## Change Guidance
 
 - Keep runtime diagnostics factual and provider-specific.

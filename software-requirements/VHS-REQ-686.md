@@ -63,6 +63,15 @@ deterministically while the helpers remain local-only tooling.
 - `tests/unit/vagrantBoxProvenance.test.ts`
 - `tests/unit/vagrantDriverArgs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/vagrantLanePreflight.test.ts`
+- `tests/unit/verifyVagrantBox.test.ts`
+- `tests/unit/vagrantReleaseValidate.test.ts`
+- `tests/unit/vagrantValidationProofDriver.test.ts`
+- `tests/unit/vagrantBoxProvenance.test.ts`
+- `tests/unit/vagrantDriverArgs.test.ts`
+
 ## Change Guidance
 
 - Keep the helpers local-only maintainer tooling (never a hosted-CI gate) and
@@ -71,4 +80,4 @@ deterministically while the helpers remain local-only tooling.
 
 ## TestID
 
-
+[[TEST-686]]

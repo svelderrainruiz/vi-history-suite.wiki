@@ -49,6 +49,11 @@ unapproved command.
 - `tests/unit/fileLinuxValidationGapScript.test.ts`
 - `tests/unit/issueStandardsTriageScript.test.ts`
 
+## Evidence Files
+
+- `tests/unit/fileLinuxValidationGapScript.test.ts`
+- `tests/unit/issueStandardsTriageScript.test.ts`
+
 ## Change Guidance
 
 - Keep the helpers' parse/detect/compose functions pure and their fs/spawn
@@ -57,4 +62,4 @@ unapproved command.
 
 ## TestID
 
-
+[[TEST-700]]

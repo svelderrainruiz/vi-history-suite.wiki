@@ -2,10 +2,10 @@
 
 ## Stimulus
 
-Member commit: vi-history-suite `645ae2add8ff8495ab9852cbc8a59917b87c2e8d`. Run these steps in a clean checkout of it, on linux-x64:
+Member commit: vi-history-suite `d7e47032eed0c258c78347e67d7fbe578beadf81`. Run these steps in a clean checkout of it, on linux-x64:
 
 1. `npm ci`
-2. `npx vitest run tests/unit/runtimeAvailabilityNotice.test.ts tests/unit/runtimeAvailabilityWatcher.test.ts tests/unit/runtimeReportPanel.test.ts tests/unit/openRuntimeReportPanelCommand.test.ts tests/unit/comparisonReportAction.test.ts tests/unit/dockerDaemonPlatform.test.ts tests/unit/containerImageCatalog.test.ts tests/unit/pickRuntimeProviderCommand.test.ts tests/unit/runtimeCommands.test.ts tests/unit/requirementsDocs.test.ts tests/unit/packageManifest.test.ts tests/unit/comparisonReportExecutionPlan.test.ts tests/unit/comparisonReportOptionSelection.test.ts`
+2. `npx vitest run tests/unit/runtimeAvailabilityNotice.test.ts tests/unit/runtimeAvailabilityWatcher.test.ts tests/unit/runtimeReportPanel.test.ts tests/unit/openRuntimeReportPanelCommand.test.ts tests/unit/comparisonReportAction.test.ts tests/unit/dockerDaemonPlatform.test.ts tests/unit/containerImageCatalog.test.ts tests/unit/pickRuntimeProviderCommand.test.ts tests/unit/runtimeCommands.test.ts tests/unit/comparisonReportExecutionPlan.test.ts tests/unit/comparisonReportOptionSelection.test.ts`
 
 ## Required observation
 
@@ -85,8 +85,6 @@ Each test case below passes at the member commit. Linked requirements, not verif
 - `tests/unit/runtimeCommands.test.ts` › labviewViHistory.showRuntimeSummary › does not copy when the information modal is dismissed
 - `tests/unit/runtimeCommands.test.ts` › registerRuntimeRuntimeCommands default dependencies (VHS-REQ-617) › falls back to vscode.workspace.isTrusted when no isTrusted dependency is injected
 - `tests/unit/runtimeCommands.test.ts` › buildRuntimeSummaryReport docker recommendation (VHS-REQ-617.9) › reports the docker CLI path and a docker recommendation
-- `tests/unit/requirementsDocs.test.ts`
-- `tests/unit/packageManifest.test.ts`
 - `tests/unit/comparisonReportExecutionPlan.test.ts`
 - `tests/unit/comparisonReportOptionSelection.test.ts` › applyComparisonReportOptionSelection (VHS-REQ-645.5) › writes ignore=true when an include checkbox is deselected
 - `tests/unit/comparisonReportOptionSelection.test.ts` › applyComparisonReportOptionSelection (VHS-REQ-645.5) › writes ignore=false when an include checkbox is selected

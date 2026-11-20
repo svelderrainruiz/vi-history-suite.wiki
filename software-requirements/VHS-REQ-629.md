@@ -66,6 +66,10 @@ generic `Install LabVIEW` action that points at the full LabVIEW installer.
 - `tests/unit/runtimeAvailabilityNotice.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/runtimeAvailabilityNotice.test.ts`
+
 ## Change Guidance
 
 - Keep the dedicated LabVIEW CLI download URL free of volatile tracking
@@ -76,4 +80,4 @@ generic `Install LabVIEW` action that points at the full LabVIEW installer.
 
 ## TestID
 
-
+[[TEST-629]]

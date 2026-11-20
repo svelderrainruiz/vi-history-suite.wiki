@@ -70,6 +70,11 @@ newest-supported default) for the comparison runtime to consume.
 - `tests/unit/packageManifest.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/openRuntimeReportPanelCommand.test.ts`
+- 1 further cited test file(s) are omitted by the page-margin cap, see docs/testing/wiki-stub-reasons.json.
+
 ## Change Guidance
 
 - Keep the default resolution backward-compatible: an unset setting must
@@ -77,4 +82,4 @@ newest-supported default) for the comparison runtime to consume.
 
 ## TestID
 
-
+[[TEST-649]]

@@ -62,6 +62,10 @@ problem.
 - `tests/unit/comparisonReportRuntimeExecution.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonReportRuntimeExecution.test.ts`
+
 ## Change Guidance
 
 - Scope strictly to the Linux container invalid-VI-path case; never attach the
@@ -70,4 +74,4 @@ problem.
 
 ## TestID
 
-
+[[TEST-663]]

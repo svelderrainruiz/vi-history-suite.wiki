@@ -72,6 +72,13 @@ ratchets.
 - `tests/unit/traceabilityAuditScript.test.ts`
 - `tests/unit/mutationWorkflow.test.ts`
 
+## Evidence Files
+
+- `tests/unit/coverageMapScript.test.ts`
+- `tests/unit/closeoutEvidenceScript.test.ts`
+- `tests/unit/traceabilityAuditScript.test.ts`
+- `tests/unit/mutationWorkflow.test.ts`
+
 ## Change Guidance
 
 - Keep this requirement focused on coverage intelligence and risk

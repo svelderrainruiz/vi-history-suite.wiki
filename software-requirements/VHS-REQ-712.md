@@ -88,6 +88,14 @@ the LabVIEW-backed preview and comparison report remain the visual artifacts.
 - `tests/unit/lvkitCompareViRevisions.test.ts`
 - `tests/unit/lvkitRealIntegration.test.ts`
 
+## Evidence Files
+
+- `tests/unit/lvkitDiffModel.test.ts`
+- `tests/unit/lvkitSemanticAdapter.test.ts`
+- `tests/unit/lvkitLocator.test.ts`
+- `tests/unit/lvkitCompareViRevisions.test.ts`
+- `tests/unit/lvkitRealIntegration.test.ts`
+
 ## Change Guidance
 
 - Evolve the parser and adapter additively (lvkit document schema id
@@ -100,4 +108,4 @@ the LabVIEW-backed preview and comparison report remain the visual artifacts.
 
 ## TestID
 
-
+[[TEST-712]]

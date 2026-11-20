@@ -37,6 +37,10 @@ Comparison preflight shall derive revision blob specifiers as
 
 - `tests/unit/comparisonReportPreflight.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonReportPreflight.test.ts`
+
 ## Change Guidance
 
 - Preserve revision-specific comparison, not current-file comparison.
@@ -45,4 +49,4 @@ Comparison preflight shall derive revision blob specifiers as
 
 ## TestID
 
-
+[[TEST-127]]

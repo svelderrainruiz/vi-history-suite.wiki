@@ -102,6 +102,12 @@ transport.
 - `tests/unit/viPreviewCacheWarmerCli.test.ts`
 - `tests/unit/codespacePreviewCacheTemplate.test.ts`
 
+## Evidence Files
+
+- `tests/unit/viPreviewWorkspaceScan.test.ts`
+- `tests/unit/viPreviewCacheWarmerCli.test.ts`
+- `tests/unit/codespacePreviewCacheTemplate.test.ts`
+
 ## Change Guidance
 
 - Keep the worker read-only against the workspace (it only reads VIs and writes
@@ -111,4 +117,4 @@ transport.
 
 ## TestID
 
-
+[[TEST-671]]

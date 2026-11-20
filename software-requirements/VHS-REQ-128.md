@@ -36,10 +36,14 @@ content-detected LabVIEW VI files before reporting the pair as ready.
 
 - `tests/unit/comparisonReportPreflight.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonReportPreflight.test.ts`
+
 ## Change Guidance
 
 - Do not invoke external comparison tooling before content checks pass.
 
 ## TestID
 
-
+[[TEST-128]]

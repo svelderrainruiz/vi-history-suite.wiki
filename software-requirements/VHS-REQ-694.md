@@ -43,6 +43,10 @@ least-privilege permissions.
 
 - `tests/unit/repoTruthReadModelWorkflow.test.ts`
 
+## Evidence Files
+
+- `tests/unit/repoTruthReadModelWorkflow.test.ts`
+
 ## Change Guidance
 
 - Keep permissions least-privilege (`contents: read`) and the workflow
@@ -50,4 +54,4 @@ least-privilege permissions.
 
 ## TestID
 
-
+[[TEST-694]]

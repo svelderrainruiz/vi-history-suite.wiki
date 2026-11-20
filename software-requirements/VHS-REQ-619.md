@@ -70,6 +70,12 @@ prerequisite is missing.
 - `tests/unit/extensionActivationLazySideEffects.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/gitPrerequisiteDetect.test.ts`
+- `tests/unit/gitPrerequisiteNotice.test.ts`
+- `tests/unit/extensionActivationLazySideEffects.test.ts`
+
 ## Change Guidance
 
 - Keep Git detection synchronous in spirit (one probe, cached) and never
@@ -79,4 +85,4 @@ prerequisite is missing.
 
 ## TestID
 
-
+[[TEST-619]]

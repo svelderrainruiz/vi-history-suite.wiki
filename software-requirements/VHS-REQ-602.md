@@ -52,6 +52,11 @@ analysis on main, develop, pull requests, weekly schedule, and manual dispatch.
 - `tests/unit/packageRuntimeSurfaceAudit.test.ts`
 - `manual:dependabot-pr-checks`
 
+## Evidence Files
+
+- `tests/unit/securityMaintenanceWorkflows.test.ts`
+- `tests/unit/packageRuntimeSurfaceAudit.test.ts`
+
 ## Change Guidance
 
 - Keep major dependency updates independently reviewable unless a future
@@ -59,4 +64,4 @@ analysis on main, develop, pull requests, weekly schedule, and manual dispatch.
 
 ## TestID
 
-
+[[TEST-602]]

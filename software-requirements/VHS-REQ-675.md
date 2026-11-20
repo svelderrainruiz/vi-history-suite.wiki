@@ -68,6 +68,11 @@ of the preview-cache fabric and never launches LabVIEW or mutates the cache.
 - `tests/unit/viPreviewCacheHealth.test.ts`
 - `tests/unit/viPreviewCacheHealthCli.test.ts`
 
+## Evidence Files
+
+- `tests/unit/viPreviewCacheHealth.test.ts`
+- `tests/unit/viPreviewCacheHealthCli.test.ts`
+
 ## Change Guidance
 
 - Keep the read-model non-mutating and derived from the three ground-truth
@@ -77,4 +82,4 @@ of the preview-cache fabric and never launches LabVIEW or mutates the cache.
 
 ## TestID
 
-
+[[TEST-675]]

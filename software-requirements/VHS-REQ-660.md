@@ -78,6 +78,11 @@ feature is discoverable before one is run.
 - `tests/unit/requirementsDocs.test.ts`
 - `manual:source-control-semantic-change-hover`
 
+## Evidence Files
+
+- `tests/unit/viSemanticNarrativeCache.test.ts`
+- `tests/unit/viSemanticDecorationProvider.test.ts`
+
 ## Change Guidance
 
 - Keep the decoration path cache-only and workspace-trust gated; never run or
@@ -87,4 +92,4 @@ feature is discoverable before one is run.
 
 ## TestID
 
-
+[[TEST-660]]

@@ -159,6 +159,18 @@ index files so humans can target requirement IDs for agent-assisted changes.
 - `tests/unit/recordRuntimeValidationScript.test.ts`
 - `manual:requirements-quality-check-system-scope`
 
+## Evidence Files
+
+- `tests/unit/requirementsCsvColumns.test.ts`
+- `tests/unit/requirementsIntegrity.test.ts`
+- `tests/unit/requirementVerificationLinkage.test.ts`
+- `tests/unit/requirementCriteriaInventory.test.ts`
+- `tests/unit/requirementsManifestExport.test.ts`
+- `tests/unit/schemaEnvelopeLib.test.ts`
+- `tests/unit/outputContractLib.test.ts`
+- `tests/unit/recordRuntimeValidationScript.test.ts`
+- 4 further cited test file(s) are omitted by the page-margin cap, see docs/testing/wiki-stub-reasons.json.
+
 ## Change Guidance
 
 - Do not silently remove requirement IDs; retire or supersede them through the
@@ -167,4 +179,4 @@ index files so humans can target requirement IDs for agent-assisted changes.
 
 ## TestID
 
-
+[[TEST-601]]

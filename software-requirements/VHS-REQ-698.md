@@ -61,6 +61,12 @@ fail-closed without it.
 - `tests/unit/controlPlaneLoopWorkflow.test.ts`
 - `tests/unit/controlPlaneApplyScript.test.ts`
 
+## Evidence Files
+
+- `tests/unit/renderControlPlaneDigestScript.test.ts`
+- `tests/unit/controlPlaneLoopWorkflow.test.ts`
+- `tests/unit/controlPlaneApplyScript.test.ts`
+
 ## Change Guidance
 
 - The radar workflow token must never gain Project #4 write scope; board writes
@@ -69,4 +75,4 @@ fail-closed without it.
 
 ## TestID
 
-
+[[TEST-698]]

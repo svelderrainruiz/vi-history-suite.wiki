@@ -55,6 +55,10 @@ or the advisory (never fail-closed) mutation posture is caught by the unit gate.
 
 - `tests/unit/developerEnvironmentConfig.test.ts`
 
+## Evidence Files
+
+- `tests/unit/developerEnvironmentConfig.test.ts`
+
 ## Change Guidance
 
 - Keep the build config scoped to `src/**/*.ts` → `out`, the workspace launch
@@ -64,4 +68,4 @@ or the advisory (never fail-closed) mutation posture is caught by the unit gate.
 
 ## TestID
 
-
+[[TEST-688]]

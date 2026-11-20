@@ -74,6 +74,12 @@ missed the shared LabVIEW CLI launcher.
 - `tests/unit/comparisonRuntimeLocator.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/labviewInstallCatalog.test.ts`
+- `tests/unit/runtimeAutoDetect.test.ts`
+- `tests/unit/comparisonRuntimeLocator.test.ts`
+
 ## Change Guidance
 
 - Keep the catalog the single source of truth: add new documented install
@@ -85,4 +91,4 @@ missed the shared LabVIEW CLI launcher.
 
 ## TestID
 
-
+[[TEST-632]]

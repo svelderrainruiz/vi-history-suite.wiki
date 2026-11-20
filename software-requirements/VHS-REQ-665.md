@@ -68,6 +68,10 @@ host-native path (no toggle) is unchanged.
 - `tests/unit/requirementsDocs.test.ts`
 - `manual:vagrant-hostnative-x86-headless`
 
+## Evidence Files
+
+- `tests/unit/comparisonReportRuntimeExecution.test.ts`
+
 ## Change Guidance
 
 - Keep the headless launch technique aligned with the windows-container
@@ -78,4 +82,4 @@ host-native path (no toggle) is unchanged.
 
 ## TestID
 
-
+[[TEST-665]]

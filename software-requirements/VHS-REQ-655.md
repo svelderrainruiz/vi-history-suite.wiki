@@ -65,6 +65,11 @@ real download size rather than the layer-weighted approximation of [[VHS-REQ-654
 - `tests/unit/requirementsDocs.test.ts`
 - `manual:windows-container-image-cold-pull-progress`
 
+## Evidence Files
+
+- `tests/unit/dockerImageDownloadSize.test.ts`
+- `tests/unit/dockerImagePullProgress.test.ts`
+
 ## Change Guidance
 
 - Keep the manifest resolution anonymous, bounded, and pinned to the Docker Hub
@@ -75,4 +80,4 @@ real download size rather than the layer-weighted approximation of [[VHS-REQ-654
 
 ## TestID
 
-
+[[TEST-655]]

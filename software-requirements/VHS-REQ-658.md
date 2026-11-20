@@ -94,6 +94,13 @@ agree but the VI file itself is newer than the engine.
 - `tests/unit/comparisonRuntimeDoctor.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonReportRuntimeExecution.test.ts`
+- `tests/unit/comparisonReportAction.test.ts`
+- `tests/unit/openViHistoryCommand.test.ts`
+- `tests/unit/comparisonRuntimeDoctor.test.ts`
+
 ## Change Guidance
 
 - Keep the classifier keyed on the stable LabVIEW stderr text rather than the
@@ -104,4 +111,4 @@ agree but the VI file itself is newer than the engine.
 
 ## TestID
 
-
+[[TEST-658]]

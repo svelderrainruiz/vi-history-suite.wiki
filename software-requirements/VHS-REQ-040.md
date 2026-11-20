@@ -45,10 +45,14 @@ per-retained-commit subject and body facts.
 - `tests/unit/historyReviewPacket.test.ts`
 - `tests/integration/suite/extensionHost.test.ts`
 
+## Evidence Files
+
+- `tests/unit/historyReviewPacket.test.ts`
+
 ## Change Guidance
 
 - Keep binary semantic claims out of Git-only packet text.
 
 ## TestID
 
-
+[[TEST-040]]

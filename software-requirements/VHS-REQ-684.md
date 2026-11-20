@@ -66,6 +66,14 @@ tooling with their command boundaries injectable.
 - `tests/unit/runLinuxIntegrationHost.test.ts`
 - `tests/unit/runWindowsIntegrationHost.test.ts`
 
+## Evidence Files
+
+- `tests/unit/bootstrapLinuxVsCodeHost.test.ts`
+- `tests/unit/preparePublicRepoCloneScript.test.ts`
+- `tests/unit/preparePublicTestFixtureScript.test.ts`
+- `tests/unit/runLinuxIntegrationHost.test.ts`
+- `tests/unit/runWindowsIntegrationHost.test.ts`
+
 ## Change Guidance
 
 - Keep the command boundaries injectable so these scripts stay unit-verifiable
@@ -74,4 +82,4 @@ tooling with their command boundaries injectable.
 
 ## TestID
 
-
+[[TEST-684]]

@@ -74,6 +74,12 @@ fails closed to the bundled build rather than silently running mismatched code.
 - `tests/unit/packageManifest.test.ts`
 - `tests/unit/codespacePreviewCacheTemplate.test.ts`
 
+## Evidence Files
+
+- `tests/unit/devToolsResolver.test.ts`
+- `tests/unit/viSemanticMcpServerProvider.test.ts`
+- `tests/unit/codespacePreviewCacheTemplate.test.ts`
+
 ## Change Guidance
 
 - Preserve the fail-closed posture: an unverified or untrusted pin must fall
@@ -83,4 +89,4 @@ fails closed to the bundled build rather than silently running mismatched code.
 
 ## TestID
 
-
+[[TEST-677]]

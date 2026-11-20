@@ -42,10 +42,15 @@ external process execution on VS Code workspace trust.
 - `tests/unit/extensionActivationLazySideEffects.test.ts`
 - `tests/integration/suite/extensionHost.test.ts`
 
+## Evidence Files
+
+- `tests/unit/openViHistoryCommand.test.ts`
+- `tests/unit/extensionActivationLazySideEffects.test.ts`
+
 ## Change Guidance
 
 - Trust checks are safety boundaries, not convenience prompts.
 
 ## TestID
 
-
+[[TEST-012]]

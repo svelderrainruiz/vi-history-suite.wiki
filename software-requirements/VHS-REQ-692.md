@@ -56,6 +56,10 @@ and gates nothing.
 
 - `tests/unit/readRepoTruthScript.test.ts`
 
+## Evidence Files
+
+- `tests/unit/readRepoTruthScript.test.ts`
+
 ## Change Guidance
 
 - Keep the packet schema-versioned and non-gating; add new ground-truth domains
@@ -63,4 +67,4 @@ and gates nothing.
 
 ## TestID
 
-
+[[TEST-692]]

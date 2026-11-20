@@ -64,6 +64,11 @@ that already advises setting these paths functional end to end.
 - `tests/unit/packageManifest.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonReportAction.test.ts`
+- `tests/unit/runtimeAvailabilityNotice.test.ts`
+
 ## Change Guidance
 
 - Keep the gate override trust-based: the gate checks only that the
@@ -75,4 +80,4 @@ that already advises setting these paths functional end to end.
 
 ## TestID
 
-
+[[TEST-633]]

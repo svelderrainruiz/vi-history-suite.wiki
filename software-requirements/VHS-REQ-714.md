@@ -73,6 +73,12 @@ dedicated store, MCP tool, and benchmark correlation build on.
 - `tests/unit/lvkitViScanProvider.test.ts`
 - `tests/unit/lvkitViScanRealIntegration.test.ts`
 
+## Evidence Files
+
+- `tests/unit/lvkitViScanModel.test.ts`
+- `tests/unit/lvkitViScanProvider.test.ts`
+- `tests/unit/lvkitViScanRealIntegration.test.ts`
+
 ## Change Guidance
 
 - Evolve the model additively under the store schema id
@@ -85,4 +91,4 @@ dedicated store, MCP tool, and benchmark correlation build on.
 
 ## TestID
 
-
+[[TEST-714]]

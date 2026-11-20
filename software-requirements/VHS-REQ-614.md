@@ -47,6 +47,11 @@ output behavior through stable fakes.
 - `tests/unit/requirementsDocs.test.ts`
 - `tests/unit/traceabilityAuditScript.test.ts`
 
+## Evidence Files
+
+- `tests/unit/vscodeTestHarness.test.ts`
+- `tests/unit/traceabilityAuditScript.test.ts`
+
 ## Change Guidance
 
 - Keep this requirement focused on reusable test architecture. Do not change

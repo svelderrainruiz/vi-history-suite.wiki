@@ -64,6 +64,12 @@ commit body that is otherwise unrecoverable from the rendered binary VI diff.
 - `tests/unit/comparisonReportAction.test.ts`
 - `tests/unit/comparisonReportExport.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonReportPacket.test.ts`
+- `tests/unit/comparisonReportAction.test.ts`
+- `tests/unit/comparisonReportExport.test.ts`
+
 ## Change Guidance
 
 - Reuse the commit-body escaping, line-break preservation, and empty-body
@@ -72,4 +78,4 @@ commit body that is otherwise unrecoverable from the rendered binary VI diff.
 
 ## TestID
 
-
+[[TEST-644]]

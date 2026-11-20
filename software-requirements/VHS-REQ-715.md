@@ -63,6 +63,11 @@ perfmon sample-series parser additively.
 - `tests/unit/perfmonSampleSeries.test.ts`
 - `tests/unit/perfmonCapturePlan.test.ts`
 
+## Evidence Files
+
+- `tests/unit/perfmonSampleSeries.test.ts`
+- `tests/unit/perfmonCapturePlan.test.ts`
+
 ## Change Guidance
 
 - Evolve the channel model additively; a breaking change (removing or renaming
@@ -73,4 +78,4 @@ perfmon sample-series parser additively.
 
 ## TestID
 
-
+[[TEST-715]]

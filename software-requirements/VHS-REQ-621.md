@@ -99,6 +99,14 @@ hunting for the setting.
 - `tests/unit/openViHistoryCommand.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonReportRuntimeExecution.test.ts`
+- `tests/unit/comparisonRuntimeLocator.test.ts`
+- `tests/unit/comparisonRuntimeDoctor.test.ts`
+- `tests/unit/comparisonReportAction.test.ts`
+- `tests/unit/openViHistoryCommand.test.ts`
+
 ## Change Guidance
 
 - When extending the locator with new fact fields, propagate

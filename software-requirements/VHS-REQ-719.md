@@ -87,6 +87,15 @@ would reject.
 - `tests/unit/systemCapability.test.ts`
 - `tests/unit/agentLaunchGate.test.ts`
 
+## Evidence Files
+
+- `tests/unit/branchFlowEnforce.test.ts`
+- `tests/unit/collabPromote.test.ts`
+- `tests/unit/agentGateway.test.ts`
+- `tests/unit/prePushGateWiring.test.ts`
+- `tests/unit/systemCapability.test.ts`
+- `tests/unit/agentLaunchGate.test.ts`
+
 ## Change Guidance
 
 - Keep the pre-push enforcement fail-closed and enforce-only (never mutate git)
@@ -99,4 +108,4 @@ would reject.
 
 ## TestID
 
-
+[[TEST-719]]

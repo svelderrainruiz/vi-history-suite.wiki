@@ -54,6 +54,10 @@ update-check a version.
 - `tests/unit/devToolsRuntime.test.ts`
 - `tests/unit/packageManifest.test.ts`
 
+## Evidence Files
+
+- `tests/unit/devToolsRuntime.test.ts`
+
 ## Change Guidance
 
 - Keep the status read-only; if new lifecycle state is added, extend the
@@ -61,4 +65,4 @@ update-check a version.
 
 ## TestID
 
-
+[[TEST-680]]

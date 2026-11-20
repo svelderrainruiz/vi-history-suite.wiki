@@ -38,10 +38,14 @@ service shall select the most specific matching repository root.
 - `tests/unit/viHistoryService.test.ts`
 - `tests/unit/gitApi.test.ts`
 
+## Evidence Files
+
+- `tests/unit/viHistoryService.test.ts`
+
 ## Change Guidance
 
 - Keep Git API and CLI fallback behavior aligned.
 
 ## TestID
 
-
+[[TEST-061]]

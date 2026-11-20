@@ -49,6 +49,11 @@ active editor resource.
 - `tests/unit/extensionActivationLazySideEffects.test.ts`
 - `tests/unit/packageManifest.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonReportAction.test.ts`
+- `tests/unit/extensionActivationLazySideEffects.test.ts`
+
 ## Change Guidance
 
 - The re-entry action must reuse `labviewViHistory.open` rather than
@@ -56,4 +61,4 @@ active editor resource.
 
 ## TestID
 
-
+[[TEST-638]]

@@ -126,6 +126,14 @@ rather than a confusing comparison failure; `UNSTAGING` always runs
 - `tests/unit/windowsContainerViCompareWorkflow.test.ts`
 - `tests/unit/linuxContainerViCompareWorkflow.test.ts`
 
+## Evidence Files
+
+- `tests/unit/comparisonPreviewPipeline.test.ts`
+- `tests/unit/comparisonPreviewPipelineIntegration.test.ts`
+- `tests/unit/stagedViPreviewValidatorFactory.test.ts`
+- `tests/unit/windowsContainerViCompareWorkflow.test.ts`
+- `tests/unit/linuxContainerViCompareWorkflow.test.ts`
+
 ## Change Guidance
 
 - Keep each iteration a single-cycle timed loop (exactly one LabVIEW
@@ -136,4 +144,4 @@ rather than a confusing comparison failure; `UNSTAGING` always runs
 
 ## TestID
 
-
+[[TEST-699]]

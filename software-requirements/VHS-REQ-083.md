@@ -39,6 +39,10 @@ and its contributed commands without eager repository indexing side effects.
 - `tests/unit/packageManifest.test.ts`
 - `tests/unit/extensionActivationLazySideEffects.test.ts`
 
+## Evidence Files
+
+- `tests/unit/extensionActivationLazySideEffects.test.ts`
+
 ## Change Guidance
 
 - Do not add broad activation events (such as `*` or unfiltered language or
@@ -46,4 +50,4 @@ and its contributed commands without eager repository indexing side effects.
 
 ## TestID
 
-
+[[TEST-083]]

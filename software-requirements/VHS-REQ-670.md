@@ -85,6 +85,12 @@ release idempotently and resumably.
 - `tests/unit/releaseReadinessScript.test.ts`
 - `tests/unit/marketplaceReleaseWorkflow.test.ts`
 
+## Evidence Files
+
+- `tests/unit/releaseStateScript.test.ts`
+- `tests/unit/releaseReadinessScript.test.ts`
+- `tests/unit/marketplaceReleaseWorkflow.test.ts`
+
 ## Change Guidance
 
 - Keep the read-model non-mutating and its stages derived from ground truth;
@@ -94,4 +100,4 @@ release idempotently and resumably.
 
 ## TestID
 
-
+[[TEST-670]]

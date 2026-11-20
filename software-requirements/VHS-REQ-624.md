@@ -78,6 +78,11 @@ revision when CreateComparisonReport runs.
 - `tests/unit/comparisonReportPacket.test.ts`
 - `manual:dependency-harness-newest-tree-staging`
 
+## Evidence Files
+
+- `tests/unit/comparisonReportRuntimeExecution.test.ts`
+- `tests/unit/comparisonReportPacket.test.ts`
+
 ## Change Guidance
 
 - Provide true per-revision dependency fidelity: load each VI against its own
@@ -96,4 +101,4 @@ revision when CreateComparisonReport runs.
 
 ## TestID
 
-
+[[TEST-624]]

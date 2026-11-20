@@ -51,6 +51,10 @@ derived data rather than hardcoded strings.
 - `tests/unit/containerImageCatalog.test.ts`
 - `tests/unit/requirementsDocs.test.ts`
 
+## Evidence Files
+
+- `tests/unit/containerImageCatalog.test.ts`
+
 ## Change Guidance
 
 - Keep the tag grammar and namespace pin strict; widening either is a security
@@ -58,4 +62,4 @@ derived data rather than hardcoded strings.
 
 ## TestID
 
-
+[[TEST-646]]

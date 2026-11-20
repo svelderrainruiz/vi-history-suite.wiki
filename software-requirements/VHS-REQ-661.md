@@ -160,6 +160,13 @@ repository can consume the same source of truth as the maintainer dispatch.
 - `tests/unit/requirementsDocs.test.ts`
 - `manual:vi-semantic-pr-review-workflow-dispatch`
 
+## Evidence Files
+
+- `tests/unit/viSemanticPrReviewWorkflow.test.ts`
+- `tests/unit/viSemanticReviewOnPrTemplate.test.ts`
+- `tests/unit/viSemanticNoChangeDetection.test.ts`
+- 1 further cited test file(s) are omitted by the page-margin cap, see docs/testing/wiki-stub-reasons.json.
+
 ## Change Guidance
 
 - Never add a `pull_request` or `push` trigger; the LabVIEW container runs
@@ -169,4 +176,4 @@ repository can consume the same source of truth as the maintainer dispatch.
 
 ## TestID
 
-
+[[TEST-661]]

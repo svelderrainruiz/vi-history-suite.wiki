@@ -37,10 +37,14 @@ restrict external runtime configuration in untrusted workspaces.
 
 - `tests/unit/packageManifest.test.ts`
 
+## Evidence Files
+
+- None: reason code generic-evidence-only, see docs/testing/wiki-stub-reasons.json.
+
 ## Change Guidance
 
 - Keep manifest capability claims aligned with runtime behavior.
 
 ## TestID
 
-
+[[TEST-084]]

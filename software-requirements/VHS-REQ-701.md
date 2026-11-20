@@ -42,6 +42,10 @@ reintroduced to silently exclude a file from requirement traceability.
 
 - `tests/unit/traceabilityAuditScript.test.ts`
 
+## Evidence Files
+
+- `tests/unit/traceabilityAuditScript.test.ts`
+
 ## Change Guidance
 
 - Keep `dev-only` in the retired set so the traceability gate stays fail-closed;
@@ -50,4 +54,4 @@ reintroduced to silently exclude a file from requirement traceability.
 
 ## TestID
 
-
+[[TEST-701]]
