@@ -20,7 +20,7 @@ Missing numeric IDs are intentional.
 
 ## Requirements
 
-Each requirement has its own page (141 requirements):
+Each requirement has its own page (142 requirements):
 
 - [[VHS-REQ-001]]: VI Content Signature Detection (Active)
 - [[VHS-REQ-003]]: Optional Strict RSRC Header (Active)
@@ -163,6 +163,7 @@ Each requirement has its own page (141 requirements):
 - [[VHS-REQ-700]]: Maintainer Governance-Automation Helpers (Active)
 - [[VHS-REQ-701]]: Traceability Gate Fail-Closed On Retired Classifications (Active)
 - [[VHS-REQ-713]]: Real Windows Full-Matrix Runtime Validation Host (Active)
+- [[VHS-REQ-720]]: Fork Wiki Submissions Are Verified As Data (Active)
 
 ---
 

@@ -147,6 +147,7 @@ Related: [[Software-Requirements-Specification]], [[Home]].
 | [[VHS-REQ-700]] | Maintainer Governance-Automation Helpers | Active | CI And Developer Environment | [[TEST-700]] |
 | [[VHS-REQ-701]] | Traceability Gate Fail-Closed On Retired Classifications | Active | CI And Developer Environment | [[TEST-701]] |
 | [[VHS-REQ-713]] | Real Windows Full-Matrix Runtime Validation Host | Active | CI And Developer Environment | [[TEST-713]] |
+| [[VHS-REQ-720]] | Fork Wiki Submissions Are Verified As Data | Active | Repository Governance | — |
 
 ---
 
