@@ -2,7 +2,7 @@
 
 ## Stimulus
 
-Member commit: vi-history-suite `ffc3ebf4892d4d6b302e560b6f5aac63be26e2cd`. Run these steps in a clean checkout of it, on linux-x64:
+Member commit: vi-history-suite `9a9d3cd63e6b9ac99b2e447548bf5381cc78352e`. Run these steps in a clean checkout of it, on linux-x64:
 
 1. `npm ci`
 2. `npx vitest run tests/unit/linuxLabviewMaintainerWorkflow.test.ts tests/unit/checkMaintainerRunnerPrerequisites.test.ts`
@@ -23,6 +23,9 @@ Each test case below passes at the member commit. Linked requirements, not verif
 - `tests/unit/checkMaintainerRunnerPrerequisites.test.ts` › checkMaintainerRunnerPrerequisites.buildPrerequisiteContract › falls back to the default LOCALAPPDATA when the env var is absent
 - `tests/unit/checkMaintainerRunnerPrerequisites.test.ts` › checkMaintainerRunnerPrerequisites.buildPrerequisiteContract › lists the Linux host contract with the documented code + LabVIEW paths
 - `tests/unit/checkMaintainerRunnerPrerequisites.test.ts` › checkMaintainerRunnerPrerequisites.buildPrerequisiteContract › throws on an unsupported platform
+- `tests/unit/checkMaintainerRunnerPrerequisites.test.ts` › checkMaintainerRunnerPrerequisites Linux LabVIEW CLI detection (#33) › finds the CLI that NI installs at /usr/local/bin/LabVIEWCLI, the path the product itself uses (VHS-REQ-652.7)
+- `tests/unit/checkMaintainerRunnerPrerequisites.test.ts` › checkMaintainerRunnerPrerequisites Linux LabVIEW CLI detection (#33) › finds the CLI that NI installs at /usr/local/natinst/share/nilvcli/LabVIEWCLI, the path the product itself uses (VHS-REQ-652.7)
+- `tests/unit/checkMaintainerRunnerPrerequisites.test.ts` › checkMaintainerRunnerPrerequisites Linux LabVIEW CLI detection (#33) › finds LabVIEWCLI on PATH when it is not at a known path (VHS-REQ-652.7)
 - `tests/unit/checkMaintainerRunnerPrerequisites.test.ts` › checkMaintainerRunnerPrerequisites.resolveCommandOnPath › resolves a Windows command via PATHEXT when no extension is given
 - `tests/unit/checkMaintainerRunnerPrerequisites.test.ts` › checkMaintainerRunnerPrerequisites.resolveCommandOnPath › resolves a Linux command directly on PATH
 - `tests/unit/checkMaintainerRunnerPrerequisites.test.ts` › checkMaintainerRunnerPrerequisites.resolveCommandOnPath › returns undefined when the command is not on PATH

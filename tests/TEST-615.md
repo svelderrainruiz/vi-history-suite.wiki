@@ -2,7 +2,7 @@
 
 ## Stimulus
 
-Member commit: vi-history-suite `ffc3ebf4892d4d6b302e560b6f5aac63be26e2cd`. Run these steps in a clean checkout of it, on linux-x64:
+Member commit: vi-history-suite `9a9d3cd63e6b9ac99b2e447548bf5381cc78352e`. Run these steps in a clean checkout of it, on linux-x64:
 
 1. `npm ci`
 2. `npx vitest run tests/unit/definitionOfDoneGate.test.ts tests/unit/closeoutEvidenceScript.test.ts tests/unit/assuranceStateScript.test.ts tests/unit/multiStandardsAuditScript.test.ts tests/unit/marketplaceReleaseWorkflow.test.ts tests/unit/releaseReadinessScript.test.ts tests/unit/traceabilityAuditScript.test.ts tests/unit/customizationGovernanceAuditScript.test.ts`
